@@ -1,10 +1,10 @@
 {
-  "generated": "2026-11-28T21:57:56.906356Z",
+  "generated": "2026-11-29T02:50:34.137112Z",
   "period": {
-    "start": "2025-11-28",
-    "end": "2026-11-28"
+    "start": "2025-11-29",
+    "end": "2026-11-29"
   },
-  "total": 165,
+  "total": 167,
   "total_unique": 0,
   "hits_by_day": [
     {
@@ -342,12 +342,16 @@
     {
       "date": "2026-11-27",
       "count": 1
+    },
+    {
+      "date": "2026-11-28",
+      "count": 2
     }
   ],
   "hits": [
     {
       "path": "/",
-      "count": 37
+      "count": 38
     },
     {
       "path": "/receptes/pollastre-al-forn-amb-la-recepte-den-martin-berasategui",
@@ -390,6 +394,10 @@
       "count": 3
     },
     {
+      "path": "/categories/segons",
+      "count": 2
+    },
+    {
       "path": "/receptes/sopa-de-melo",
       "count": 2
     },
@@ -424,10 +432,6 @@
     {
       "path": "/categories/recomanacions",
       "count": 2
-    },
-    {
-      "path": "/categories/segons",
-      "count": 1
     },
     {
       "path": "/receptes/pop-la-mallorquina",
@@ -492,10 +496,10 @@
   ],
   "by_lang": {},
   "by_section": {
-    "inici": 37,
+    "inici": 38,
     "receptes": 112,
+    "categories": 7,
     "tags": 8,
-    "categories": 6,
     "recomanacions": 1,
     "legal": 1
   },
@@ -530,7 +534,8 @@
       "2026-11-06": 1,
       "2026-11-14": 1,
       "2026-11-15": 1,
-      "2026-11-17": 1
+      "2026-11-17": 1,
+      "2026-11-28": 1
     },
     "/receptes/pollastre-al-forn-amb-la-recepte-den-martin-berasategui": {
       "2026-08-19": 1,
@@ -627,6 +632,10 @@
       "2026-11-08": 1,
       "2026-11-13": 1
     },
+    "/categories/segons": {
+      "2026-11-15": 1,
+      "2026-11-28": 1
+    },
     "/receptes/sopa-de-melo": {
       "2026-09-29": 1,
       "2026-11-17": 1
@@ -662,9 +671,6 @@
     "/categories/recomanacions": {
       "2026-07-01": 1,
       "2026-08-26": 1
-    },
-    "/categories/segons": {
-      "2026-11-15": 1
     },
     "/receptes/pop-la-mallorquina": {
       "2026-11-14": 1
@@ -814,7 +820,8 @@
       "2026-11-06": 1,
       "2026-11-14": 1,
       "2026-11-15": 1,
-      "2026-11-17": 1
+      "2026-11-17": 1,
+      "2026-11-28": 1
     },
     "tags": {
       "2026-07-01": 1,
@@ -830,7 +837,8 @@
       "2026-08-08": 1,
       "2026-08-26": 1,
       "2026-11-06": 1,
-      "2026-11-15": 1
+      "2026-11-15": 1,
+      "2026-11-28": 1
     },
     "recomanacions": {
       "2026-07-01": 1
@@ -940,7 +948,7 @@
     {
       "name": "Google",
       "id": "Google",
-      "count": 103
+      "count": 104
     },
     {
       "name": "Desconegut",
