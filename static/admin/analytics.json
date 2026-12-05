@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-04T08:47:54.100169Z",
+  "generated": "2026-12-05T00:25:18.507657Z",
   "period": {
-    "start": "2025-12-04",
-    "end": "2026-12-04"
+    "start": "2025-12-05",
+    "end": "2026-12-05"
   },
-  "total": 173,
+  "total": 179,
   "total_unique": 0,
   "hits_by_day": [
     {
@@ -358,16 +358,20 @@
     {
       "date": "2026-12-03",
       "count": 4
+    },
+    {
+      "date": "2026-12-04",
+      "count": 6
     }
   ],
   "hits": [
     {
       "path": "/",
-      "count": 39
+      "count": 40
     },
     {
       "path": "/receptes/pollastre-al-forn-amb-la-recepte-den-martin-berasategui",
-      "count": 34
+      "count": 35
     },
     {
       "path": "/receptes/pollastre-rostit-amb-patates",
@@ -378,16 +382,16 @@
       "count": 11
     },
     {
+      "path": "/receptes/sarsuela-per-10-12-persones",
+      "count": 9
+    },
+    {
       "path": "/receptes/curri-casola",
       "count": 9
     },
     {
       "path": "/receptes/pop-a-feira",
       "count": 9
-    },
-    {
-      "path": "/receptes/sarsuela-per-10-12-persones",
-      "count": 8
     },
     {
       "path": "/receptes/turbot-al-forn",
@@ -442,8 +446,20 @@
       "count": 2
     },
     {
+      "path": "/categories/primers",
+      "count": 2
+    },
+    {
       "path": "/categories/recomanacions",
       "count": 2
+    },
+    {
+      "path": "/tags/gambes",
+      "count": 1
+    },
+    {
+      "path": "/tags/cues-de-rap",
+      "count": 1
     },
     {
       "path": "/receptes/conill-avui-al-forn",
@@ -504,18 +520,14 @@
     {
       "path": "/legal",
       "count": 1
-    },
-    {
-      "path": "/categories/primers",
-      "count": 1
     }
   ],
   "by_lang": {},
   "by_section": {
-    "inici": 39,
-    "receptes": 116,
-    "categories": 8,
-    "tags": 8,
+    "inici": 40,
+    "receptes": 118,
+    "categories": 9,
+    "tags": 10,
     "recomanacions": 1,
     "legal": 1
   },
@@ -552,7 +564,8 @@
       "2026-11-15": 1,
       "2026-11-17": 1,
       "2026-11-28": 1,
-      "2026-12-03": 1
+      "2026-12-03": 1,
+      "2026-12-04": 1
     },
     "/receptes/pollastre-al-forn-amb-la-recepte-den-martin-berasategui": {
       "2026-08-19": 1,
@@ -576,7 +589,8 @@
       "2026-11-18": 1,
       "2026-11-20": 2,
       "2026-11-22": 2,
-      "2026-11-24": 1
+      "2026-11-24": 1,
+      "2026-12-04": 1
     },
     "/receptes/pollastre-rostit-amb-patates": {
       "2026-07-12": 1,
@@ -605,6 +619,16 @@
       "2026-11-15": 1,
       "2026-12-02": 1
     },
+    "/receptes/sarsuela-per-10-12-persones": {
+      "2026-08-15": 1,
+      "2026-09-15": 1,
+      "2026-09-19": 1,
+      "2026-10-23": 1,
+      "2026-11-11": 2,
+      "2026-11-12": 1,
+      "2026-11-22": 1,
+      "2026-12-04": 1
+    },
     "/receptes/curri-casola": {
       "2026-08-08": 1,
       "2026-09-17": 2,
@@ -623,15 +647,6 @@
       "2026-10-24": 2,
       "2026-11-01": 1,
       "2026-11-04": 1
-    },
-    "/receptes/sarsuela-per-10-12-persones": {
-      "2026-08-15": 1,
-      "2026-09-15": 1,
-      "2026-09-19": 1,
-      "2026-10-23": 1,
-      "2026-11-11": 2,
-      "2026-11-12": 1,
-      "2026-11-22": 1
     },
     "/receptes/turbot-al-forn": {
       "2026-09-12": 2,
@@ -689,9 +704,19 @@
       "2026-07-01": 1,
       "2026-11-14": 1
     },
+    "/categories/primers": {
+      "2026-07-01": 1,
+      "2026-12-04": 1
+    },
     "/categories/recomanacions": {
       "2026-07-01": 1,
       "2026-08-26": 1
+    },
+    "/tags/gambes": {
+      "2026-12-04": 1
+    },
+    "/tags/cues-de-rap": {
+      "2026-12-04": 1
     },
     "/receptes/conill-avui-al-forn": {
       "2026-12-03": 1
@@ -736,9 +761,6 @@
       "2026-07-01": 1
     },
     "/legal": {
-      "2026-07-01": 1
-    },
-    "/categories/primers": {
       "2026-07-01": 1
     }
   },
@@ -815,7 +837,8 @@
       "2026-11-27": 1,
       "2026-12-01": 1,
       "2026-12-02": 1,
-      "2026-12-03": 2
+      "2026-12-03": 2,
+      "2026-12-04": 2
     },
     "inici": {
       "2026-07-01": 5,
@@ -849,16 +872,8 @@
       "2026-11-15": 1,
       "2026-11-17": 1,
       "2026-11-28": 1,
-      "2026-12-03": 1
-    },
-    "categories": {
-      "2026-07-01": 2,
-      "2026-08-08": 1,
-      "2026-08-26": 1,
-      "2026-11-06": 1,
-      "2026-11-15": 1,
-      "2026-11-28": 1,
-      "2026-12-03": 1
+      "2026-12-03": 1,
+      "2026-12-04": 1
     },
     "tags": {
       "2026-07-01": 1,
@@ -867,7 +882,18 @@
       "2026-09-29": 1,
       "2026-10-22": 1,
       "2026-11-17": 1,
-      "2026-11-19": 1
+      "2026-11-19": 1,
+      "2026-12-04": 2
+    },
+    "categories": {
+      "2026-07-01": 2,
+      "2026-08-08": 1,
+      "2026-08-26": 1,
+      "2026-11-06": 1,
+      "2026-11-15": 1,
+      "2026-11-28": 1,
+      "2026-12-03": 1,
+      "2026-12-04": 1
     },
     "recomanacions": {
       "2026-07-01": 1
@@ -889,12 +915,12 @@
     {
       "name": "Chrome",
       "id": "Chrome",
-      "count": 116
+      "count": 120
     },
     {
       "name": "Safari",
       "id": "Safari",
-      "count": 52
+      "count": 54
     },
     {
       "name": "Firefox",
@@ -906,12 +932,12 @@
     {
       "name": "Android",
       "id": "Android",
-      "count": 79
+      "count": 82
     },
     {
       "name": "iOS",
       "id": "iOS",
-      "count": 42
+      "count": 44
     },
     {
       "name": "Windows",
@@ -921,7 +947,7 @@
     {
       "name": "macOS",
       "id": "macOS",
-      "count": 20
+      "count": 21
     },
     {
       "name": "Linux",
@@ -933,12 +959,12 @@
     {
       "name": "phone",
       "id": "phone",
-      "count": 114
+      "count": 119
     },
     {
       "name": "desktop",
       "id": "desktop",
-      "count": 47
+      "count": 48
     },
     {
       "name": "tablet",
@@ -955,7 +981,7 @@
     {
       "name": "Spain",
       "id": "ES",
-      "count": 154
+      "count": 160
     },
     {
       "name": "United States",
@@ -977,7 +1003,7 @@
     {
       "name": "Google",
       "id": "Google",
-      "count": 108
+      "count": 111
     },
     {
       "name": "Desconegut",
