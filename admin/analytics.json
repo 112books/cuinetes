@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-05T23:39:22.198213Z",
+  "generated": "2026-12-06T05:03:10.641080Z",
   "period": {
-    "start": "2025-12-05",
-    "end": "2026-12-05"
+    "start": "2025-12-06",
+    "end": "2026-12-06"
   },
-  "total": 179,
+  "total": 180,
   "total_unique": 0,
   "hits_by_day": [
     {
@@ -362,12 +362,16 @@
     {
       "date": "2026-12-04",
       "count": 6
+    },
+    {
+      "date": "2026-12-05",
+      "count": 1
     }
   ],
   "hits": [
     {
       "path": "/",
-      "count": 40
+      "count": 41
     },
     {
       "path": "/receptes/pollastre-al-forn-amb-la-recepte-den-martin-berasategui",
@@ -524,7 +528,7 @@
   ],
   "by_lang": {},
   "by_section": {
-    "inici": 40,
+    "inici": 41,
     "receptes": 118,
     "categories": 9,
     "tags": 10,
@@ -565,7 +569,8 @@
       "2026-11-17": 1,
       "2026-11-28": 1,
       "2026-12-03": 1,
-      "2026-12-04": 1
+      "2026-12-04": 1,
+      "2026-12-05": 1
     },
     "/receptes/pollastre-al-forn-amb-la-recepte-den-martin-berasategui": {
       "2026-08-19": 1,
@@ -873,7 +878,8 @@
       "2026-11-17": 1,
       "2026-11-28": 1,
       "2026-12-03": 1,
-      "2026-12-04": 1
+      "2026-12-04": 1,
+      "2026-12-05": 1
     },
     "tags": {
       "2026-07-01": 1,
@@ -1003,7 +1009,7 @@
     {
       "name": "Google",
       "id": "Google",
-      "count": 111
+      "count": 112
     },
     {
       "name": "Desconegut",
