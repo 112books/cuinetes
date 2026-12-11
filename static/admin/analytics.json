@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-10T04:56:09.999303Z",
+  "generated": "2026-12-11T10:44:11.327386Z",
   "period": {
-    "start": "2025-12-10",
-    "end": "2026-12-10"
+    "start": "2025-12-11",
+    "end": "2026-12-11"
   },
-  "total": 187,
+  "total": 189,
   "total_unique": 0,
   "hits_by_day": [
     {
@@ -378,6 +378,10 @@
     {
       "date": "2026-12-09",
       "count": 1
+    },
+    {
+      "date": "2026-12-10",
+      "count": 2
     }
   ],
   "hits": [
@@ -387,7 +391,7 @@
     },
     {
       "path": "/receptes/pollastre-al-forn-amb-la-recepte-den-martin-berasategui",
-      "count": 38
+      "count": 39
     },
     {
       "path": "/receptes/pollastre-rostit-amb-patates",
@@ -470,6 +474,10 @@
       "count": 2
     },
     {
+      "path": "/receptes/escabetx-catalano-japones-a-la-meva-manera",
+      "count": 1
+    },
+    {
       "path": "/tags/gambes",
       "count": 1
     },
@@ -541,7 +549,7 @@
   "by_lang": {},
   "by_section": {
     "inici": 43,
-    "receptes": 122,
+    "receptes": 124,
     "categories": 10,
     "tags": 10,
     "recomanacions": 1,
@@ -610,7 +618,8 @@
       "2026-11-22": 2,
       "2026-11-24": 1,
       "2026-12-04": 1,
-      "2026-12-07": 3
+      "2026-12-07": 3,
+      "2026-12-10": 1
     },
     "/receptes/pollastre-rostit-amb-patates": {
       "2026-07-12": 1,
@@ -733,6 +742,9 @@
     "/categories/recomanacions": {
       "2026-07-01": 1,
       "2026-08-26": 1
+    },
+    "/receptes/escabetx-catalano-japones-a-la-meva-manera": {
+      "2026-12-10": 1
     },
     "/tags/gambes": {
       "2026-12-04": 1
@@ -862,7 +874,8 @@
       "2026-12-03": 2,
       "2026-12-04": 2,
       "2026-12-07": 3,
-      "2026-12-09": 1
+      "2026-12-09": 1,
+      "2026-12-10": 2
     },
     "inici": {
       "2026-07-01": 5,
@@ -943,7 +956,7 @@
     {
       "name": "Chrome",
       "id": "Chrome",
-      "count": 125
+      "count": 127
     },
     {
       "name": "Safari",
@@ -960,7 +973,7 @@
     {
       "name": "Android",
       "id": "Android",
-      "count": 86
+      "count": 87
     },
     {
       "name": "iOS",
@@ -970,7 +983,7 @@
     {
       "name": "Windows",
       "id": "Windows",
-      "count": 30
+      "count": 31
     },
     {
       "name": "macOS",
@@ -987,12 +1000,12 @@
     {
       "name": "phone",
       "id": "phone",
-      "count": 126
+      "count": 127
     },
     {
       "name": "desktop",
       "id": "desktop",
-      "count": 49
+      "count": 50
     },
     {
       "name": "tablet",
@@ -1009,7 +1022,7 @@
     {
       "name": "Spain",
       "id": "ES",
-      "count": 168
+      "count": 170
     },
     {
       "name": "United States",
@@ -1031,7 +1044,7 @@
     {
       "name": "Google",
       "id": "Google",
-      "count": 113
+      "count": 114
     },
     {
       "name": "Desconegut",
@@ -1054,6 +1067,11 @@
       "count": 2
     },
     {
+      "name": "www.bing.com",
+      "id": "www.bing.com",
+      "count": 2
+    },
+    {
       "name": "www.ecosia.org",
       "id": "www.ecosia.org",
       "count": 2
@@ -1061,11 +1079,6 @@
     {
       "name": "Yahoo",
       "id": "Yahoo",
-      "count": 1
-    },
-    {
-      "name": "www.bing.com",
-      "id": "www.bing.com",
       "count": 1
     },
     {
