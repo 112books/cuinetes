@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-12T19:08:19.695690Z",
+  "generated": "2026-12-14T00:21:52.261582Z",
   "period": {
-    "start": "2025-12-12",
-    "end": "2026-12-12"
+    "start": "2025-12-14",
+    "end": "2026-12-14"
   },
-  "total": 189,
+  "total": 194,
   "total_unique": 0,
   "hits_by_day": [
     {
@@ -382,16 +382,24 @@
     {
       "date": "2026-12-10",
       "count": 2
+    },
+    {
+      "date": "2026-12-12",
+      "count": 3
+    },
+    {
+      "date": "2026-12-13",
+      "count": 2
     }
   ],
   "hits": [
     {
       "path": "/",
-      "count": 43
+      "count": 44
     },
     {
       "path": "/receptes/pollastre-al-forn-amb-la-recepte-den-martin-berasategui",
-      "count": 39
+      "count": 40
     },
     {
       "path": "/receptes/pollastre-rostit-amb-patates",
@@ -414,15 +422,15 @@
       "count": 9
     },
     {
+      "path": "/receptes/101-canelons-de-peix",
+      "count": 5
+    },
+    {
       "path": "/receptes/coliflor-amb-beixamel",
       "count": 4
     },
     {
       "path": "/receptes/turbot-al-forn",
-      "count": 4
-    },
-    {
-      "path": "/receptes/101-canelons-de-peix",
       "count": 4
     },
     {
@@ -435,6 +443,10 @@
     },
     {
       "path": "/categories/entrants",
+      "count": 3
+    },
+    {
+      "path": "/categories/primers",
       "count": 3
     },
     {
@@ -466,12 +478,12 @@
       "count": 2
     },
     {
-      "path": "/categories/primers",
+      "path": "/categories/recomanacions",
       "count": 2
     },
     {
-      "path": "/categories/recomanacions",
-      "count": 2
+      "path": "/tags/forn",
+      "count": 1
     },
     {
       "path": "/receptes/escabetx-catalano-japones-a-la-meva-manera",
@@ -548,10 +560,10 @@
   ],
   "by_lang": {},
   "by_section": {
-    "inici": 43,
-    "receptes": 124,
-    "categories": 10,
-    "tags": 10,
+    "inici": 44,
+    "receptes": 126,
+    "categories": 11,
+    "tags": 11,
     "recomanacions": 1,
     "legal": 1
   },
@@ -592,7 +604,8 @@
       "2026-12-04": 1,
       "2026-12-05": 1,
       "2026-12-07": 1,
-      "2026-12-08": 1
+      "2026-12-08": 1,
+      "2026-12-12": 1
     },
     "/receptes/pollastre-al-forn-amb-la-recepte-den-martin-berasategui": {
       "2026-08-19": 1,
@@ -619,7 +632,8 @@
       "2026-11-24": 1,
       "2026-12-04": 1,
       "2026-12-07": 3,
-      "2026-12-10": 1
+      "2026-12-10": 1,
+      "2026-12-13": 1
     },
     "/receptes/pollastre-rostit-amb-patates": {
       "2026-07-12": 1,
@@ -677,6 +691,13 @@
       "2026-11-01": 1,
       "2026-11-04": 1
     },
+    "/receptes/101-canelons-de-peix": {
+      "2026-07-21": 1,
+      "2026-11-08": 1,
+      "2026-11-13": 1,
+      "2026-12-01": 1,
+      "2026-12-12": 1
+    },
     "/receptes/coliflor-amb-beixamel": {
       "2026-10-23": 1,
       "2026-11-07": 2,
@@ -686,12 +707,6 @@
       "2026-09-12": 2,
       "2026-10-28": 1,
       "2026-11-20": 1
-    },
-    "/receptes/101-canelons-de-peix": {
-      "2026-07-21": 1,
-      "2026-11-08": 1,
-      "2026-11-13": 1,
-      "2026-12-01": 1
     },
     "/categories/segons": {
       "2026-11-15": 1,
@@ -706,6 +721,11 @@
       "2026-08-08": 1,
       "2026-11-06": 1,
       "2026-12-08": 1
+    },
+    "/categories/primers": {
+      "2026-07-01": 1,
+      "2026-12-04": 1,
+      "2026-12-12": 1
     },
     "/receptes/sopa-de-melo": {
       "2026-09-29": 1,
@@ -735,13 +755,12 @@
       "2026-07-01": 1,
       "2026-11-14": 1
     },
-    "/categories/primers": {
-      "2026-07-01": 1,
-      "2026-12-04": 1
-    },
     "/categories/recomanacions": {
       "2026-07-01": 1,
       "2026-08-26": 1
+    },
+    "/tags/forn": {
+      "2026-12-13": 1
     },
     "/receptes/escabetx-catalano-japones-a-la-meva-manera": {
       "2026-12-10": 1
@@ -875,7 +894,9 @@
       "2026-12-04": 2,
       "2026-12-07": 3,
       "2026-12-09": 1,
-      "2026-12-10": 2
+      "2026-12-10": 2,
+      "2026-12-12": 1,
+      "2026-12-13": 1
     },
     "inici": {
       "2026-07-01": 5,
@@ -913,7 +934,8 @@
       "2026-12-04": 1,
       "2026-12-05": 1,
       "2026-12-07": 1,
-      "2026-12-08": 1
+      "2026-12-08": 1,
+      "2026-12-12": 1
     },
     "categories": {
       "2026-07-01": 2,
@@ -924,7 +946,8 @@
       "2026-11-28": 1,
       "2026-12-03": 1,
       "2026-12-04": 1,
-      "2026-12-08": 1
+      "2026-12-08": 1,
+      "2026-12-12": 1
     },
     "tags": {
       "2026-07-01": 1,
@@ -934,7 +957,8 @@
       "2026-10-22": 1,
       "2026-11-17": 1,
       "2026-11-19": 1,
-      "2026-12-04": 2
+      "2026-12-04": 2,
+      "2026-12-13": 1
     },
     "recomanacions": {
       "2026-07-01": 1
@@ -956,7 +980,7 @@
     {
       "name": "Chrome",
       "id": "Chrome",
-      "count": 128
+      "count": 130
     },
     {
       "name": "Safari",
@@ -973,7 +997,7 @@
     {
       "name": "Android",
       "id": "Android",
-      "count": 88
+      "count": 90
     },
     {
       "name": "iOS",
@@ -1000,7 +1024,7 @@
     {
       "name": "phone",
       "id": "phone",
-      "count": 130
+      "count": 132
     },
     {
       "name": "desktop",
@@ -1022,7 +1046,7 @@
     {
       "name": "Spain",
       "id": "ES",
-      "count": 173
+      "count": 175
     },
     {
       "name": "United States",
@@ -1044,7 +1068,7 @@
     {
       "name": "Google",
       "id": "Google",
-      "count": 114
+      "count": 117
     },
     {
       "name": "Desconegut",
