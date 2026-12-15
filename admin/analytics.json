@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-14T00:21:52.261582Z",
+  "generated": "2026-12-15T12:21:24.980792Z",
   "period": {
-    "start": "2025-12-14",
-    "end": "2026-12-14"
+    "start": "2025-12-15",
+    "end": "2026-12-15"
   },
-  "total": 194,
+  "total": 195,
   "total_unique": 0,
   "hits_by_day": [
     {
@@ -390,6 +390,10 @@
     {
       "date": "2026-12-13",
       "count": 2
+    },
+    {
+      "date": "2026-12-14",
+      "count": 1
     }
   ],
   "hits": [
@@ -411,7 +415,7 @@
     },
     {
       "path": "/receptes/sarsuela-per-10-12-persones",
-      "count": 9
+      "count": 10
     },
     {
       "path": "/receptes/curri-casola",
@@ -561,7 +565,7 @@
   "by_lang": {},
   "by_section": {
     "inici": 44,
-    "receptes": 126,
+    "receptes": 127,
     "categories": 11,
     "tags": 11,
     "recomanacions": 1,
@@ -670,7 +674,8 @@
       "2026-11-11": 2,
       "2026-11-12": 1,
       "2026-11-22": 1,
-      "2026-12-04": 1
+      "2026-12-04": 1,
+      "2026-12-14": 1
     },
     "/receptes/curri-casola": {
       "2026-08-08": 1,
@@ -896,7 +901,8 @@
       "2026-12-09": 1,
       "2026-12-10": 2,
       "2026-12-12": 1,
-      "2026-12-13": 1
+      "2026-12-13": 1,
+      "2026-12-14": 1
     },
     "inici": {
       "2026-07-01": 5,
@@ -980,7 +986,7 @@
     {
       "name": "Chrome",
       "id": "Chrome",
-      "count": 130
+      "count": 131
     },
     {
       "name": "Safari",
@@ -997,7 +1003,7 @@
     {
       "name": "Android",
       "id": "Android",
-      "count": 90
+      "count": 91
     },
     {
       "name": "iOS",
@@ -1024,7 +1030,7 @@
     {
       "name": "phone",
       "id": "phone",
-      "count": 132
+      "count": 133
     },
     {
       "name": "desktop",
@@ -1046,7 +1052,7 @@
     {
       "name": "Spain",
       "id": "ES",
-      "count": 175
+      "count": 176
     },
     {
       "name": "United States",
@@ -1068,7 +1074,7 @@
     {
       "name": "Google",
       "id": "Google",
-      "count": 117
+      "count": 118
     },
     {
       "name": "Desconegut",
