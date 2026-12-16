@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-15T12:21:24.980792Z",
+  "generated": "2026-12-16T17:42:01.013746Z",
   "period": {
-    "start": "2025-12-15",
-    "end": "2026-12-15"
+    "start": "2025-12-16",
+    "end": "2026-12-16"
   },
-  "total": 195,
+  "total": 196,
   "total_unique": 0,
   "hits_by_day": [
     {
@@ -394,6 +394,10 @@
     {
       "date": "2026-12-14",
       "count": 1
+    },
+    {
+      "date": "2026-12-15",
+      "count": 1
     }
   ],
   "hits": [
@@ -403,7 +407,7 @@
     },
     {
       "path": "/receptes/pollastre-al-forn-amb-la-recepte-den-martin-berasategui",
-      "count": 40
+      "count": 41
     },
     {
       "path": "/receptes/pollastre-rostit-amb-patates",
@@ -565,7 +569,7 @@
   "by_lang": {},
   "by_section": {
     "inici": 44,
-    "receptes": 127,
+    "receptes": 128,
     "categories": 11,
     "tags": 11,
     "recomanacions": 1,
@@ -637,7 +641,8 @@
       "2026-12-04": 1,
       "2026-12-07": 3,
       "2026-12-10": 1,
-      "2026-12-13": 1
+      "2026-12-13": 1,
+      "2026-12-15": 1
     },
     "/receptes/pollastre-rostit-amb-patates": {
       "2026-07-12": 1,
@@ -902,7 +907,8 @@
       "2026-12-10": 2,
       "2026-12-12": 1,
       "2026-12-13": 1,
-      "2026-12-14": 1
+      "2026-12-14": 1,
+      "2026-12-15": 1
     },
     "inici": {
       "2026-07-01": 5,
@@ -991,7 +997,7 @@
     {
       "name": "Safari",
       "id": "Safari",
-      "count": 59
+      "count": 60
     },
     {
       "name": "Firefox",
@@ -1008,7 +1014,7 @@
     {
       "name": "iOS",
       "id": "iOS",
-      "count": 49
+      "count": 50
     },
     {
       "name": "Windows",
@@ -1030,7 +1036,7 @@
     {
       "name": "phone",
       "id": "phone",
-      "count": 133
+      "count": 134
     },
     {
       "name": "desktop",
@@ -1052,7 +1058,7 @@
     {
       "name": "Spain",
       "id": "ES",
-      "count": 176
+      "count": 177
     },
     {
       "name": "United States",
@@ -1074,7 +1080,7 @@
     {
       "name": "Google",
       "id": "Google",
-      "count": 118
+      "count": 119
     },
     {
       "name": "Desconegut",
