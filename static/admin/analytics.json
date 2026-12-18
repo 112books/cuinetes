@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-17T21:39:10.101007Z",
+  "generated": "2026-12-18T01:06:21.486691Z",
   "period": {
-    "start": "2025-12-17",
-    "end": "2026-12-17"
+    "start": "2025-12-18",
+    "end": "2026-12-18"
   },
-  "total": 198,
+  "total": 199,
   "total_unique": 0,
   "hits_by_day": [
     {
@@ -402,6 +402,10 @@
     {
       "date": "2026-12-16",
       "count": 2
+    },
+    {
+      "date": "2026-12-17",
+      "count": 1
     }
   ],
   "hits": [
@@ -418,12 +422,12 @@
       "count": 12
     },
     {
-      "path": "/receptes/com-coure-be-larros-basmati",
+      "path": "/receptes/sarsuela-per-10-12-persones",
       "count": 11
     },
     {
-      "path": "/receptes/sarsuela-per-10-12-persones",
-      "count": 10
+      "path": "/receptes/com-coure-be-larros-basmati",
+      "count": 11
     },
     {
       "path": "/receptes/curri-casola",
@@ -573,7 +577,7 @@
   "by_lang": {},
   "by_section": {
     "inici": 46,
-    "receptes": 128,
+    "receptes": 129,
     "categories": 11,
     "tags": 11,
     "recomanacions": 1,
@@ -663,6 +667,18 @@
       "2026-11-27": 1,
       "2026-12-03": 1
     },
+    "/receptes/sarsuela-per-10-12-persones": {
+      "2026-08-15": 1,
+      "2026-09-15": 1,
+      "2026-09-19": 1,
+      "2026-10-23": 1,
+      "2026-11-11": 2,
+      "2026-11-12": 1,
+      "2026-11-22": 1,
+      "2026-12-04": 1,
+      "2026-12-14": 1,
+      "2026-12-17": 1
+    },
     "/receptes/com-coure-be-larros-basmati": {
       "2026-07-22": 1,
       "2026-09-02": 1,
@@ -675,17 +691,6 @@
       "2026-10-22": 1,
       "2026-11-15": 1,
       "2026-12-02": 1
-    },
-    "/receptes/sarsuela-per-10-12-persones": {
-      "2026-08-15": 1,
-      "2026-09-15": 1,
-      "2026-09-19": 1,
-      "2026-10-23": 1,
-      "2026-11-11": 2,
-      "2026-11-12": 1,
-      "2026-11-22": 1,
-      "2026-12-04": 1,
-      "2026-12-14": 1
     },
     "/receptes/curri-casola": {
       "2026-08-08": 1,
@@ -913,7 +918,8 @@
       "2026-12-12": 1,
       "2026-12-13": 1,
       "2026-12-14": 1,
-      "2026-12-15": 1
+      "2026-12-15": 1,
+      "2026-12-17": 1
     },
     "inici": {
       "2026-07-01": 5,
@@ -1086,7 +1092,7 @@
     {
       "name": "Google",
       "id": "Google",
-      "count": 119
+      "count": 120
     },
     {
       "name": "Desconegut",
