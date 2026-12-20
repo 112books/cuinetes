@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-19T22:40:37.559483Z",
+  "generated": "2026-12-20T01:34:30.183660Z",
   "period": {
-    "start": "2025-12-19",
-    "end": "2026-12-19"
+    "start": "2025-12-20",
+    "end": "2026-12-20"
   },
-  "total": 201,
+  "total": 204,
   "total_unique": 0,
   "hits_by_day": [
     {
@@ -410,6 +410,10 @@
     {
       "date": "2026-12-18",
       "count": 2
+    },
+    {
+      "date": "2026-12-19",
+      "count": 3
     }
   ],
   "hits": [
@@ -422,15 +426,15 @@
       "count": 41
     },
     {
+      "path": "/receptes/com-coure-be-larros-basmati",
+      "count": 13
+    },
+    {
       "path": "/receptes/pollastre-rostit-amb-patates",
       "count": 12
     },
     {
       "path": "/receptes/sarsuela-per-10-12-persones",
-      "count": 11
-    },
-    {
-      "path": "/receptes/com-coure-be-larros-basmati",
       "count": 11
     },
     {
@@ -471,6 +475,10 @@
     },
     {
       "path": "/receptes/escabetx-catalano-japones-a-la-meva-manera",
+      "count": 2
+    },
+    {
+      "path": "/tags/basmati",
       "count": 2
     },
     {
@@ -546,10 +554,6 @@
       "count": 1
     },
     {
-      "path": "/tags/basmati",
-      "count": 1
-    },
-    {
       "path": "/receptes/sopa-de-ceva-porro-i-cardamomo-acompanyat-de-llom-embutxat",
       "count": 1
     },
@@ -585,9 +589,9 @@
   "by_lang": {},
   "by_section": {
     "inici": 46,
-    "receptes": 130,
+    "receptes": 132,
     "categories": 11,
-    "tags": 12,
+    "tags": 13,
     "recomanacions": 1,
     "legal": 1
   },
@@ -661,6 +665,20 @@
       "2026-12-13": 1,
       "2026-12-15": 1
     },
+    "/receptes/com-coure-be-larros-basmati": {
+      "2026-07-22": 1,
+      "2026-09-02": 1,
+      "2026-09-03": 1,
+      "2026-09-04": 1,
+      "2026-09-20": 1,
+      "2026-10-04": 1,
+      "2026-10-05": 1,
+      "2026-10-06": 1,
+      "2026-10-22": 1,
+      "2026-11-15": 1,
+      "2026-12-02": 1,
+      "2026-12-19": 2
+    },
     "/receptes/pollastre-rostit-amb-patates": {
       "2026-07-12": 1,
       "2026-07-26": 1,
@@ -686,19 +704,6 @@
       "2026-12-04": 1,
       "2026-12-14": 1,
       "2026-12-17": 1
-    },
-    "/receptes/com-coure-be-larros-basmati": {
-      "2026-07-22": 1,
-      "2026-09-02": 1,
-      "2026-09-03": 1,
-      "2026-09-04": 1,
-      "2026-09-20": 1,
-      "2026-10-04": 1,
-      "2026-10-05": 1,
-      "2026-10-06": 1,
-      "2026-10-22": 1,
-      "2026-11-15": 1,
-      "2026-12-02": 1
     },
     "/receptes/curri-casola": {
       "2026-08-08": 1,
@@ -758,6 +763,10 @@
     "/receptes/escabetx-catalano-japones-a-la-meva-manera": {
       "2026-12-10": 1,
       "2026-12-18": 1
+    },
+    "/tags/basmati": {
+      "2026-10-22": 1,
+      "2026-12-19": 1
     },
     "/receptes/sopa-de-melo": {
       "2026-09-29": 1,
@@ -819,9 +828,6 @@
       "2026-10-23": 1
     },
     "/receptes/carbassa-farcida": {
-      "2026-10-22": 1
-    },
-    "/tags/basmati": {
       "2026-10-22": 1
     },
     "/receptes/sopa-de-ceva-porro-i-cardamomo-acompanyat-de-llom-embutxat": {
@@ -932,7 +938,8 @@
       "2026-12-14": 1,
       "2026-12-15": 1,
       "2026-12-17": 1,
-      "2026-12-18": 1
+      "2026-12-18": 1,
+      "2026-12-19": 2
     },
     "inici": {
       "2026-07-01": 5,
@@ -984,7 +991,8 @@
       "2026-11-19": 1,
       "2026-12-04": 2,
       "2026-12-13": 1,
-      "2026-12-18": 1
+      "2026-12-18": 1,
+      "2026-12-19": 1
     },
     "categories": {
       "2026-07-01": 2,
@@ -1023,7 +1031,7 @@
     {
       "name": "Safari",
       "id": "Safari",
-      "count": 61
+      "count": 62
     },
     {
       "name": "Firefox",
@@ -1050,7 +1058,7 @@
     {
       "name": "macOS",
       "id": "macOS",
-      "count": 22
+      "count": 23
     },
     {
       "name": "Linux",
@@ -1070,21 +1078,21 @@
       "count": 50
     },
     {
-      "name": "desktophd",
-      "id": "desktophd",
+      "name": "tablet",
+      "id": "tablet",
       "count": 8
     },
     {
-      "name": "tablet",
-      "id": "tablet",
-      "count": 7
+      "name": "desktophd",
+      "id": "desktophd",
+      "count": 8
     }
   ],
   "locations": [
     {
       "name": "Spain",
       "id": "ES",
-      "count": 183
+      "count": 184
     },
     {
       "name": "United States",
@@ -1106,7 +1114,7 @@
     {
       "name": "Google",
       "id": "Google",
-      "count": 121
+      "count": 123
     },
     {
       "name": "Desconegut",
