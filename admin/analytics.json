@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-20T22:02:01.998691Z",
+  "generated": "2026-12-21T01:44:40.347563Z",
   "period": {
-    "start": "2025-12-20",
-    "end": "2026-12-20"
+    "start": "2025-12-21",
+    "end": "2026-12-21"
   },
-  "total": 204,
+  "total": 205,
   "total_unique": 0,
   "hits_by_day": [
     {
@@ -697,6 +697,10 @@
     },
     {
       "date": "2026-12-20",
+      "count": 1
+    },
+    {
+      "date": "2026-12-21",
       "count": 0
     }
   ],
@@ -707,7 +711,7 @@
     },
     {
       "path": "/receptes/pollastre-al-forn-amb-la-recepte-den-martin-berasategui",
-      "count": 41
+      "count": 42
     },
     {
       "path": "/receptes/com-coure-be-larros-basmati",
@@ -873,7 +877,7 @@
   "by_lang": {},
   "by_section": {
     "inici": 46,
-    "receptes": 132,
+    "receptes": 133,
     "categories": 11,
     "tags": 13,
     "recomanacions": 1,
@@ -947,7 +951,8 @@
       "2026-12-07": 3,
       "2026-12-10": 1,
       "2026-12-13": 1,
-      "2026-12-15": 1
+      "2026-12-15": 1,
+      "2026-12-20": 1
     },
     "/receptes/com-coure-be-larros-basmati": {
       "2026-07-22": 1,
@@ -1223,7 +1228,8 @@
       "2026-12-15": 1,
       "2026-12-17": 1,
       "2026-12-18": 1,
-      "2026-12-19": 2
+      "2026-12-19": 2,
+      "2026-12-20": 1
     },
     "inici": {
       "2026-07-01": 5,
@@ -1398,7 +1404,7 @@
     {
       "name": "Google",
       "id": "Google",
-      "count": 123
+      "count": 124
     },
     {
       "name": "Desconegut",
