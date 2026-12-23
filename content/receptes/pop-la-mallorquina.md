@@ -11,9 +11,7 @@ lead: "Recepta de @benjami Villoslada 😉 Aquesta setmana he vist una recepta a
 dificultat: ""
 temps: ""
 racions: 4
----
-
-Recepta de @benjami Villoslada 😉
+---Recepta de @benjami Villoslada 😉
 
 Aquesta setmana he vist una recepta al Facebook d'un [pop a la mallorquina](https://www.facebook.com/photo.php?fbid=10151912706426325&set=a.10150644528611325.399645.557931324&type=1&theater&notif_t=photo_reply) i, casualment, tenia 4 pops mitjans de platja acabats de comprar a la peixeteria.
 
@@ -40,3 +38,8 @@ No us espanteu, en pocs minuts començareu a sentir un «tot-toc-toc», és el p
 
 Apa, a disfrutar d'aquesta recepta que esta bonisssima!
 
+## Galeria
+
+<div class="recepta-galeria">
+<a href="/images/receptes/pop-la-mallorquina-01.jpg"><img src="/images/receptes/pop-la-mallorquina-01.jpg" alt="pop la mallorquina: foto 1" loading="lazy"></a>
+</div>

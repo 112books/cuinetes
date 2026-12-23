@@ -12,9 +12,7 @@ image: "/images/receptes/image-8.png"
 dificultat: ""
 temps: ""
 racions: 4
----
-
-Bé, una recepta més. Aquesta m’encanta. Fins aleshores feia la massa que la meva mare va ensenyar-me i que és bona i l’he utlitzat durant monts d’anys. Fe fet el farciment més bó per a mi és amb tonyina, ceba, tomàquet i formatge (si formatge!!) que és d’ella (menys el formatge).
+---Bé, una recepta més. Aquesta m’encanta. Fins aleshores feia la massa que la meva mare va ensenyar-me i que és bona i l’he utlitzat durant monts d’anys. Fe fet el farciment més bó per a mi és amb tonyina, ceba, tomàquet i formatge (si formatge!!) que és d’ella (menys el formatge).
 
 Aquesta recepta ésta feta originalment com a peus de foto de tot el procès amb l’amiga Giorgia de Bolonia (gracies Gi!) així que la forma d’esplicar-la és un xic extranya. Podeu seguir-la en plan fotonovela a: <https://photos.app.goo.gl/tYh5U8wDGHUf516a6>
 
@@ -63,3 +61,9 @@ Tornem a la massa
   * I el resultat després de 15-20 minuts de forn a tot drap
   * En aquesta hem fet una “Margarita” i l’altre part amb botifarra i bolets!!
   * Després de menjar la pizza amb el vinet és MOLT recomanable fer una bona migdiada
+
+## Galeria
+
+<div class="recepta-galeria">
+<a href="/images/receptes/la-pizza-de-giorgia-01.jpg"><img src="/images/receptes/la-pizza-de-giorgia-01.jpg" alt="la pizza de giorgia: foto 1" loading="lazy"></a>
+</div>

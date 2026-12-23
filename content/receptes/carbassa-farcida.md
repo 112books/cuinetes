@@ -11,9 +11,7 @@ image: "/images/receptes/image-1.png"
 dificultat: ""
 temps: ""
 racions: 4
----
-
-Doncs si, avui no sé per què però m'ha donar per posar-me a la cuina una estona. Ahir vaig tenir la idea i avui l'he posada en pràctica. Vaig comprar l'altre dia una carbassa i volia fer-la d'una forma diferent així que.. a la cuina hi falta gent!
+---Doncs si, avui no sé per què però m'ha donar per posar-me a la cuina una estona. Ahir vaig tenir la idea i avui l'he posada en pràctica. Vaig comprar l'altre dia una carbassa i volia fer-la d'una forma diferent així que.. a la cuina hi falta gent!
 
 Els ingredients per a 4 persones:
 
@@ -57,3 +55,9 @@ Farcir la carbassa:
 
 Llest, només cal emplatar i a jalar!  
 Bon profit!
+
+## Galeria
+
+<div class="recepta-galeria">
+<a href="/images/receptes/carbassa-farcida-01.jpg"><img src="/images/receptes/carbassa-farcida-01.jpg" alt="carbassa farcida: foto 1" loading="lazy"></a>
+</div>

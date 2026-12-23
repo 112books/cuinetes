@@ -13,9 +13,7 @@ lead: "Ingredients: - 2 alls (ben picats) - Llom embutxat (ben sec) al gust - Un
 dificultat: ""
 temps: ""
 racions: 4
----
-
-**Ingredients:**
+---**Ingredients:**
 
 - 2  
 alls (ben picats)  
@@ -111,3 +109,16 @@ permeti 😉
 
 Bon  
 profit!
+
+## Galeria
+
+<div class="recepta-galeria">
+<a href="/images/receptes/camagrocs-amb-patates-i-llom-embutxat-i-01.jpg"><img src="/images/receptes/camagrocs-amb-patates-i-llom-embutxat-i-01.jpg" alt="camagrocs amb patates i llom embutxat i: foto 1" loading="lazy"></a>
+<a href="/images/receptes/camagrocs-amb-patates-i-llom-embutxat-i-02.jpg"><img src="/images/receptes/camagrocs-amb-patates-i-llom-embutxat-i-02.jpg" alt="camagrocs amb patates i llom embutxat i: foto 2" loading="lazy"></a>
+<a href="/images/receptes/camagrocs-amb-patates-i-llom-embutxat-i-03.jpg"><img src="/images/receptes/camagrocs-amb-patates-i-llom-embutxat-i-03.jpg" alt="camagrocs amb patates i llom embutxat i: foto 3" loading="lazy"></a>
+<a href="/images/receptes/camagrocs-amb-patates-i-llom-embutxat-i-04.jpg"><img src="/images/receptes/camagrocs-amb-patates-i-llom-embutxat-i-04.jpg" alt="camagrocs amb patates i llom embutxat i: foto 4" loading="lazy"></a>
+<a href="/images/receptes/camagrocs-amb-patates-i-llom-embutxat-i-05.jpg"><img src="/images/receptes/camagrocs-amb-patates-i-llom-embutxat-i-05.jpg" alt="camagrocs amb patates i llom embutxat i: foto 5" loading="lazy"></a>
+<a href="/images/receptes/camagrocs-amb-patates-i-llom-embutxat-i-06.jpg"><img src="/images/receptes/camagrocs-amb-patates-i-llom-embutxat-i-06.jpg" alt="camagrocs amb patates i llom embutxat i: foto 6" loading="lazy"></a>
+<a href="/images/receptes/camagrocs-amb-patates-i-llom-embutxat-i-07.jpg"><img src="/images/receptes/camagrocs-amb-patates-i-llom-embutxat-i-07.jpg" alt="camagrocs amb patates i llom embutxat i: foto 7" loading="lazy"></a>
+<a href="/images/receptes/camagrocs-amb-patates-i-llom-embutxat-i-08.jpg"><img src="/images/receptes/camagrocs-amb-patates-i-llom-embutxat-i-08.jpg" alt="camagrocs amb patates i llom embutxat i: foto 8" loading="lazy"></a>
+</div>
