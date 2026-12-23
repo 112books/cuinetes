@@ -11,8 +11,6 @@ temps: ""
 racions: 4
 ---
 
-[](http://1.bp.blogspot.com/-GfHIOi7AfVY/UUopQ8IDhYI/AAAAAAADnbg/Yu2f-B70QMU/s1600/salmo-micro.JPG.scaled1000.jpg)
-
 Bé, ja que darrerament tinc que fer bondat, inicio ara receptes super-sanes per evitar que el metge hem renyi. Avui us poso una mena de «Papillote» que he adaptat amb cocció al microones i així no embrutar el forn. La recepta és extremadament senzilla i queda prou bo.  
 Ingredients i preparació:
 

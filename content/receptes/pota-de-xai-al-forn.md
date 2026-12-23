@@ -11,13 +11,7 @@ lead: "Bé, seguint amb la recuperació de fotos de receptes aqui teniu una pota
 dificultat: ""
 temps: ""
 racions: 4
----
-
-[](http://1.bp.blogspot.com/-Of0Tygqr3Yg/UUomu4LVWNI/AAAAAAADnbA/o2Bd_sYi_qE/s1600/Pota_de_xai_al_forn02.jpeg.scaled1000.jpg)
-
-[](http://2.bp.blogspot.com/-gtgaBySV_NI/UUomvWPNZSI/AAAAAAADnbE/aqrUO3RH1P4/s1600/Pota_de_xai_al_forn01.jpeg.scaled1000.jpg)
-
-Bé, seguint amb la recuperació de fotos de receptes aqui teniu una pota de xai al forn, amb fons de patata i ceba.
+---Bé, seguint amb la recuperació de fotos de receptes aqui teniu una pota de xai al forn, amb fons de patata i ceba.
 
 La recepta no te massa res de complicat:
 
@@ -32,3 +26,9 @@ La recepta no te massa res de complicat:
   * Apliquem amb un cullerot una bona i generosa quantitat de suc sobre la peça.
   * Repetir la operació cada 5-10 minutets
   * Acabarem deixant el foc a baixa, a uns 120 ºC, esperar a que la olor delati que ja esta llest i verifiqueu puntxant la pota. Ha de quedar que es desfaci a la boca i un xic cruixen per fora.
+
+## Galeria
+
+<div class="recepta-galeria">
+<a href="/images/receptes/pota-de-xai-al-forn-01.jpg"><img src="/images/receptes/pota-de-xai-al-forn-01.jpg" alt="pota de xai al forn: foto 1" loading="lazy"></a>
+</div>

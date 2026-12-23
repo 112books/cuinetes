@@ -12,9 +12,7 @@ lead: "Adaptació de 1001 versions de suquets de peix de varies fonts. L'altre d
 dificultat: ""
 temps: ""
 racions: 4
----
-
-Adaptació de 1001 versions de suquets de peix de varies fonts. L'altre dia, el darrer de l'any, aprofitant una incursió al supermercat, vaig enamorar-me d'un Rap.
+---Adaptació de 1001 versions de suquets de peix de varies fonts. L'altre dia, el darrer de l'any, aprofitant una incursió al supermercat, vaig enamorar-me d'un Rap.
 
 **Ingredients:**
 
@@ -55,3 +53,16 @@ Adaptació de 1001 versions de suquets de peix de varies fonts. L'altre dia, el 
   * Un cap de rap dona per molt de brou.. Jo sempre el faig llar o abundant i aquell mateix dia, al vespre, només vaig tenir que colar el brou, afegir-li un grapat d'arròs i 17 minuts fent xup-xup. Una sopeta de peix espectacularment senzilla i bona a la vegada.
 
 * * * * * * * *
+
+## Galeria
+
+<div class="recepta-galeria">
+<a href="/images/receptes/suquet-de-rap-sopa-de-peix-01.jpg"><img src="/images/receptes/suquet-de-rap-sopa-de-peix-01.jpg" alt="suquet de rap sopa de peix: foto 1" loading="lazy"></a>
+<a href="/images/receptes/suquet-de-rap-sopa-de-peix-02.jpg"><img src="/images/receptes/suquet-de-rap-sopa-de-peix-02.jpg" alt="suquet de rap sopa de peix: foto 2" loading="lazy"></a>
+<a href="/images/receptes/suquet-de-rap-sopa-de-peix-03.jpg"><img src="/images/receptes/suquet-de-rap-sopa-de-peix-03.jpg" alt="suquet de rap sopa de peix: foto 3" loading="lazy"></a>
+<a href="/images/receptes/suquet-de-rap-sopa-de-peix-04.jpg"><img src="/images/receptes/suquet-de-rap-sopa-de-peix-04.jpg" alt="suquet de rap sopa de peix: foto 4" loading="lazy"></a>
+<a href="/images/receptes/suquet-de-rap-sopa-de-peix-05.jpg"><img src="/images/receptes/suquet-de-rap-sopa-de-peix-05.jpg" alt="suquet de rap sopa de peix: foto 5" loading="lazy"></a>
+<a href="/images/receptes/suquet-de-rap-sopa-de-peix-06.jpg"><img src="/images/receptes/suquet-de-rap-sopa-de-peix-06.jpg" alt="suquet de rap sopa de peix: foto 6" loading="lazy"></a>
+<a href="/images/receptes/suquet-de-rap-sopa-de-peix-07.jpg"><img src="/images/receptes/suquet-de-rap-sopa-de-peix-07.jpg" alt="suquet de rap sopa de peix: foto 7" loading="lazy"></a>
+<a href="/images/receptes/suquet-de-rap-sopa-de-peix-08.jpg"><img src="/images/receptes/suquet-de-rap-sopa-de-peix-08.jpg" alt="suquet de rap sopa de peix: foto 8" loading="lazy"></a>
+</div>

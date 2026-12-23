@@ -12,9 +12,7 @@ lead: "Aquí la meva pizza per a dies que no tinc ganes ni temps de cuinar. Amé
 dificultat: ""
 temps: ""
 racions: 4
----
-
-Aquí la meva pizza per a dies que no tinc ganes ni temps de cuinar. Amés està estupenda.
+---Aquí la meva pizza per a dies que no tinc ganes ni temps de cuinar. Amés està estupenda.
 
 **Ingredients** :
 
@@ -40,3 +38,12 @@ Aquí la meva pizza per a dies que no tinc ganes ni temps de cuinar. Amés està
   * Tallem i a gaudir a tope!
 
 * * * * * * *
+
+## Galeria
+
+<div class="recepta-galeria">
+<a href="/images/receptes/pizza-de-tres-peixos-01.jpg"><img src="/images/receptes/pizza-de-tres-peixos-01.jpg" alt="pizza de tres peixos: foto 1" loading="lazy"></a>
+<a href="/images/receptes/pizza-de-tres-peixos-02.jpg"><img src="/images/receptes/pizza-de-tres-peixos-02.jpg" alt="pizza de tres peixos: foto 2" loading="lazy"></a>
+<a href="/images/receptes/pizza-de-tres-peixos-03.jpg"><img src="/images/receptes/pizza-de-tres-peixos-03.jpg" alt="pizza de tres peixos: foto 3" loading="lazy"></a>
+<a href="/images/receptes/pizza-de-tres-peixos-04.jpg"><img src="/images/receptes/pizza-de-tres-peixos-04.jpg" alt="pizza de tres peixos: foto 4" loading="lazy"></a>
+</div>

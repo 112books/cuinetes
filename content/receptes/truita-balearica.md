@@ -11,9 +11,7 @@ lead: "Recepta fàcil, ràpida i que et farà llepar els morros! Ingredients: Ou
 dificultat: ""
 temps: ""
 racions: 4
----
-
-##  Recepta fàcil, ràpida i que et farà llepar els morros!
+---##  Recepta fàcil, ràpida i que et farà llepar els morros!
 
 ###  Ingredients:
 
@@ -43,12 +41,11 @@ Per acompanyar aquesta truita que jo anomeno «Truita Baleàrica» en honor als 
 
 Us en deixo unes fotos per a qui no els agrada llegir i gaudeixen més amb els ulls que amb la boca.
 
-[](https://1.bp.blogspot.com/-UUi35b6yUEM/XpGbRu3GJpI/AAAAAAAF-bY/xBl6BMLP3NUOthi-ixyFzjaURN7o_dCKwCLcBGAsYHQ/s1600/001.jpg)
+## Galeria
 
-[](https://1.bp.blogspot.com/-7kjSjg4pikQ/XpGbRnOEawI/AAAAAAAF-bU/j8QaDO5nA74a7IXh3_teIUJ86fDWru0mgCLcBGAsYHQ/s1600/002.jpg)
-
-[](https://1.bp.blogspot.com/-yAxHhdUe-Mc/XpGbRhu0hNI/AAAAAAAF-bc/C0IV6n1mgIU1etPgoIAC_K0lmYpeDJIdwCLcBGAsYHQ/s1600/003.jpg)
-
-[](https://1.bp.blogspot.com/-1NHbtTdZ-IQ/XpGbSYR485I/AAAAAAAF-bg/qbIfZbIgcwsJJJZexZySoK_BuN2RgY-CQCLcBGAsYHQ/s1600/004.jpg)
-
-[](https://1.bp.blogspot.com/-YY0hEjqfTxs/XpGbSjxMhhI/AAAAAAAF-bk/2wYJR8DyN-A6vtBwB3oTnMGkrwEfWDntQCLcBGAsYHQ/s1600/005.jpg)
+<div class="recepta-galeria">
+<a href="/images/receptes/truita-balearica-01.jpg"><img src="/images/receptes/truita-balearica-01.jpg" alt="truita balearica: foto 1" loading="lazy"></a>
+<a href="/images/receptes/truita-balearica-02.jpg"><img src="/images/receptes/truita-balearica-02.jpg" alt="truita balearica: foto 2" loading="lazy"></a>
+<a href="/images/receptes/truita-balearica-03.jpg"><img src="/images/receptes/truita-balearica-03.jpg" alt="truita balearica: foto 3" loading="lazy"></a>
+<a href="/images/receptes/truita-balearica-04.jpg"><img src="/images/receptes/truita-balearica-04.jpg" alt="truita balearica: foto 4" loading="lazy"></a>
+</div>

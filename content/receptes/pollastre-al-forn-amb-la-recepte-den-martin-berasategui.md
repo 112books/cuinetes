@@ -11,9 +11,7 @@ lead: "Ingredients Elaboració Nota És important salar el pollastre per fora a 
 dificultat: ""
 temps: ""
 racions: 4
----
-
-## Ingredients
+---## Ingredients
 
   * 1 pollastre sencer (2 kg aprox.)
   * 1 cullerada sopera d'oli d'oliva
@@ -38,3 +36,13 @@ racions: 4
 És important salar el pollastre per fora a l'últim moment i deixar-lo reposar. Això ens ajudarà que el pollastre agafi un bon color i que, amb el repòs, els sucs es mantinguin al seu interior.
 
 Recepta original: [diariovasco.com](https://www.diariovasco.com/gastronomia/recetas/martin-berasategui/receta-pollo-asado-20200110111659-nt.html)
+
+## Galeria
+
+<div class="recepta-galeria">
+<a href="/images/receptes/pollastre-al-forn-amb-la-recepte-den-martin-berasategui-01.jpg"><img src="/images/receptes/pollastre-al-forn-amb-la-recepte-den-martin-berasategui-01.jpg" alt="pollastre al forn amb la recepte den martin berasategui: foto 1" loading="lazy"></a>
+<a href="/images/receptes/pollastre-al-forn-amb-la-recepte-den-martin-berasategui-02.jpg"><img src="/images/receptes/pollastre-al-forn-amb-la-recepte-den-martin-berasategui-02.jpg" alt="pollastre al forn amb la recepte den martin berasategui: foto 2" loading="lazy"></a>
+<a href="/images/receptes/pollastre-al-forn-amb-la-recepte-den-martin-berasategui-03.jpg"><img src="/images/receptes/pollastre-al-forn-amb-la-recepte-den-martin-berasategui-03.jpg" alt="pollastre al forn amb la recepte den martin berasategui: foto 3" loading="lazy"></a>
+<a href="/images/receptes/pollastre-al-forn-amb-la-recepte-den-martin-berasategui-04.jpg"><img src="/images/receptes/pollastre-al-forn-amb-la-recepte-den-martin-berasategui-04.jpg" alt="pollastre al forn amb la recepte den martin berasategui: foto 4" loading="lazy"></a>
+<a href="/images/receptes/pollastre-al-forn-amb-la-recepte-den-martin-berasategui-05.jpg"><img src="/images/receptes/pollastre-al-forn-amb-la-recepte-den-martin-berasategui-05.jpg" alt="pollastre al forn amb la recepte den martin berasategui: foto 5" loading="lazy"></a>
+</div>

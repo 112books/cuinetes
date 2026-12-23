@@ -14,8 +14,6 @@ temps: ""
 racions: 4
 ---
 
-[](http://24.media.tumblr.com/tumblr_lzei4xyttR1qj2mnyo1_1280.jpg)
-
 Avui tenia ganes de fer aquesta recepta que vaig provar l'altre dia al bar de l'Ateneu Popular de 9 Barris. Ara no sé com es deia, però ve a ser un Humus però fet amb albergínia. Jo, com de costum, ho he fet a la meva manera.  
 Així ho he fet:
 

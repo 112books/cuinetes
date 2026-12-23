@@ -124,6 +124,12 @@ Per acompanyar el pastís de 12 persones.
 - [ ] Conyac o brandi (opcional)
 - [ ] Sucre (opcional, per al tomàquet)
 
+## Recepta adaptada de
+
+Aquest pastís és una adaptació del clàssic **pastís de cabracho** (cap-roig) de la casa Arzak, aquell que va arribar a les taules de Nadal de mig país i que ja no se n'ha anat. La recepta original és de l'Esther Clemente, publicada a [Directo al Paladar](https://www.directoalpaladar.com/recetas-de-pescados-y-mariscos/pastel-cabracho-receta-facil-clasico-moderno-que-arzak-llevo-a-nuestras-mesas-navidad) amb el títol *Pastel de cabracho: receta fácil del clásico moderno de Arzak típico de Asturias*.
+
+Aquí està feta amb gallineta, que és igual de bona i molt més econòmica. El cabracho s'ha posat pels núvols i, per a un pastís com aquest —on el peix es tritura amb la nata i el tomàquet—, no cal deixar-s'hi la paga. L'escórpora també hi va de primera.
+
 ## Galeria
 
 <div class="recepta-galeria">

@@ -14,25 +14,7 @@ lead: "Ja és tardor fa dies i un dels plats que més m'agraden és l'arròs amb
 dificultat: ""
 temps: ""
 racions: 4
----
-
-[](http://3.bp.blogspot.com/-lXaZz8fSwW8/UUowFIDdeHI/AAAAAAADncY/SFrsP5XVvkA/s1600/02.JPG.scaled1000.jpg)
-
-[](http://3.bp.blogspot.com/-om3BOLsuTzc/UUowFW4kynI/AAAAAAADncc/DpXZFvEUkCE/s1600/04.JPG.scaled1000.jpg)
-
-[](http://3.bp.blogspot.com/-xniGKqVMP5o/UUowF6ouGBI/AAAAAAADnck/SDILxkN89gU/s1600/03.JPG.scaled1000.jpg)
-
-[](http://4.bp.blogspot.com/-cmQo4bas22o/UUowHS4aliI/AAAAAAADncw/5gYaY3yLN7Y/s1600/05.JPG.scaled1000.jpg)
-
-[](http://1.bp.blogspot.com/-D4IALmq9YKM/UUowIHXpr6I/AAAAAAADnc4/ZO0NJZ3utiU/s1600/06.JPG.scaled1000.jpg)
-
-[](http://3.bp.blogspot.com/-P3tT-ppFO4w/UUowIHdOpuI/AAAAAAADnc8/EhsUedEQzrs/s1600/07.JPG.scaled1000.jpg)
-
-[](http://2.bp.blogspot.com/-XoJ69L0xRjo/UUowJv5JAcI/AAAAAAADndI/iFAnySXuK2I/s1600/08.JPG.scaled1000.jpg)
-
-[](http://3.bp.blogspot.com/-esu_fvAa5-U/UUowKbDG7WI/AAAAAAADndQ/eHqDez0qaVo/s1600/09.JPG.scaled1000.jpg)
-
-Ja és tardor fa dies i un dels plats que més m'agraden és l'arròs amb bacallà i carxofes. Aquí l arecepta dedicada a tots els que reclameu que no pari de posar receptetes de les meves 😉  
+---Ja és tardor fa dies i un dels plats que més m'agraden és l'arròs amb bacallà i carxofes. Aquí l arecepta dedicada a tots els que reclameu que no pari de posar receptetes de les meves 😉  
 **Ingredients, per a 4 persones:**
 
   * Alls, uns quants
@@ -56,3 +38,15 @@ Removem l'arròs fins que absorbeixi tots els suquets de la verdura i es torrin 
 Ja que és tardor també li he afegit unes llavors de magrana que li donaran un bon gust i un toc de color.  
 A continuació i posem l'aigua ben calenta corresponent, el doble de volum que d'arròs.  
 Esperem el 20 minuts de rigor, deixem reposar la caçola 5 minuts tapada amb un drap i.. a menjar!!
+
+## Galeria
+
+<div class="recepta-galeria">
+<a href="/images/receptes/arros-amb-bacalla-i-carxofes-01.jpg"><img src="/images/receptes/arros-amb-bacalla-i-carxofes-01.jpg" alt="arros amb bacalla i carxofes: foto 1" loading="lazy"></a>
+<a href="/images/receptes/arros-amb-bacalla-i-carxofes-02.jpg"><img src="/images/receptes/arros-amb-bacalla-i-carxofes-02.jpg" alt="arros amb bacalla i carxofes: foto 2" loading="lazy"></a>
+<a href="/images/receptes/arros-amb-bacalla-i-carxofes-03.jpg"><img src="/images/receptes/arros-amb-bacalla-i-carxofes-03.jpg" alt="arros amb bacalla i carxofes: foto 3" loading="lazy"></a>
+<a href="/images/receptes/arros-amb-bacalla-i-carxofes-04.jpg"><img src="/images/receptes/arros-amb-bacalla-i-carxofes-04.jpg" alt="arros amb bacalla i carxofes: foto 4" loading="lazy"></a>
+<a href="/images/receptes/arros-amb-bacalla-i-carxofes-05.jpg"><img src="/images/receptes/arros-amb-bacalla-i-carxofes-05.jpg" alt="arros amb bacalla i carxofes: foto 5" loading="lazy"></a>
+<a href="/images/receptes/arros-amb-bacalla-i-carxofes-06.jpg"><img src="/images/receptes/arros-amb-bacalla-i-carxofes-06.jpg" alt="arros amb bacalla i carxofes: foto 6" loading="lazy"></a>
+<a href="/images/receptes/arros-amb-bacalla-i-carxofes-07.jpg"><img src="/images/receptes/arros-amb-bacalla-i-carxofes-07.jpg" alt="arros amb bacalla i carxofes: foto 7" loading="lazy"></a>
+</div>

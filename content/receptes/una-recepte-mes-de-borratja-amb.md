@@ -15,8 +15,6 @@ temps: ""
 racions: 4
 ---
 
-[](http://1.bp.blogspot.com/-MTWtbxerjKw/UpZeEGPLwKI/AAAAAAAD95k/QyZPY_3ymAU/s1600/borajas.jpg)
-
 Avui m'he recordat que una amiga va comentar-me ja fa temps que al barri hi ha una verduleria que venen “Borrajas”, Borratja en català.
 
 Va fer-me gràcia ja que tot sovint viatjo a terres de Teruel per qüestions de família i és allà on més popular és aquesta verdura.

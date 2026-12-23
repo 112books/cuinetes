@@ -13,9 +13,7 @@ lead: "L'altre dia varen regalar-nos una magnífica coliflor de l'hort d'uns ami
 dificultat: ""
 temps: ""
 racions: 4
----
-
-L'altre dia varen regalar-nos una magnífica coliflor de l'hort d'uns amics. Es una verdura que habitualment fa mandra de fer però aquesta manera de preparar-la m'encanta.
+---L'altre dia varen regalar-nos una magnífica coliflor de l'hort d'uns amics. Es una verdura que habitualment fa mandra de fer però aquesta manera de preparar-la m'encanta.
 
 Així que per aprofitar-la i gaudir-ne vaig cercar algunes receptes per Internet i vaig inspirar-me amb aquesta: [recetasderechupete.com](https://www.recetasderechupete.com/coliflor-gratinada-al-horno-con-bechamel/7220/).
 
@@ -44,3 +42,17 @@ Així que per aprofitar-la i gaudir-ne vaig cercar algunes receptes per Internet
   * AIxò és tot. Recomano menjar-ho acabat de sortir del forn ben calent.
 
 * * * * * * * * * A la propera provaré la[ variant d'en Carlos](https://www.hogarmania.com/cocina/recetas/ensaladas-verduras/coliflor-bechamel-sesamo-karlos-arguinano.html?utm_source=FacebookKarlos&utm_medium=social&utm_campaign=coliflor-bechamel-sesamo-karlos-arguinano&fbclid=IwAR1h1IrCZ96OLzhjkNEdZhYu8LXoUCsDHyuk2aSi2GiQ7xvlRd58Co3Mtd4), Carlos Argiñano.
+
+## Galeria
+
+<div class="recepta-galeria">
+<a href="/images/receptes/coliflor-amb-beixamel-01.jpg"><img src="/images/receptes/coliflor-amb-beixamel-01.jpg" alt="coliflor amb beixamel: foto 1" loading="lazy"></a>
+<a href="/images/receptes/coliflor-amb-beixamel-02.jpg"><img src="/images/receptes/coliflor-amb-beixamel-02.jpg" alt="coliflor amb beixamel: foto 2" loading="lazy"></a>
+<a href="/images/receptes/coliflor-amb-beixamel-03.jpg"><img src="/images/receptes/coliflor-amb-beixamel-03.jpg" alt="coliflor amb beixamel: foto 3" loading="lazy"></a>
+<a href="/images/receptes/coliflor-amb-beixamel-04.jpg"><img src="/images/receptes/coliflor-amb-beixamel-04.jpg" alt="coliflor amb beixamel: foto 4" loading="lazy"></a>
+<a href="/images/receptes/coliflor-amb-beixamel-05.jpg"><img src="/images/receptes/coliflor-amb-beixamel-05.jpg" alt="coliflor amb beixamel: foto 5" loading="lazy"></a>
+<a href="/images/receptes/coliflor-amb-beixamel-06.jpg"><img src="/images/receptes/coliflor-amb-beixamel-06.jpg" alt="coliflor amb beixamel: foto 6" loading="lazy"></a>
+<a href="/images/receptes/coliflor-amb-beixamel-07.jpg"><img src="/images/receptes/coliflor-amb-beixamel-07.jpg" alt="coliflor amb beixamel: foto 7" loading="lazy"></a>
+<a href="/images/receptes/coliflor-amb-beixamel-08.jpg"><img src="/images/receptes/coliflor-amb-beixamel-08.jpg" alt="coliflor amb beixamel: foto 8" loading="lazy"></a>
+<a href="/images/receptes/coliflor-amb-beixamel-09.jpg"><img src="/images/receptes/coliflor-amb-beixamel-09.jpg" alt="coliflor amb beixamel: foto 9" loading="lazy"></a>
+</div>

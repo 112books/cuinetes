@@ -11,8 +11,6 @@ temps: ""
 racions: 4
 ---
 
-[](http://1.bp.blogspot.com/-Ij3FB6xn5W8/UUopo30sKSI/AAAAAAADnbo/I0TVrCAb0xw/s1600/IMG_0336.jpg.scaled1000.jpg)
-
 Avui, per celebrar el dia assolellat que fa, he preparat un dinar ràpid, sa i econòmic. He passat per el super i he comprat un parell de llenguados i uns musclos. La preparació de lo més senzill:
 
 Els musclos:

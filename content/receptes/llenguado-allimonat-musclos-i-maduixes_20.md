@@ -11,8 +11,6 @@ temps: ""
 racions: 4
 ---
 
-[](http://4.bp.blogspot.com/-6VSUh6dCVj8/UUoqBs6OSwI/AAAAAAADnbw/pLcE3zAnMvg/s1600/pasta_peix_broquil.jpg.scaled1000.jpg)
-
 La recepta d'avui és una adaptació a una pasta amb bròquil que vaig probar amb uns amics italians a London. En aquella ocasió era ben senzill però no per això dolent; Espagueti amb bròquil i Parma, res més.  
 Jo feia temps que volia fer la mateixa recepta però l'he complementat un xic. Així que aquí us la publico:  
 Ingredients (per a 2 persones)

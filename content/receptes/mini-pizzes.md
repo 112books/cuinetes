@@ -9,16 +9,12 @@ lead: "Estic recuperant fotos antiges de receptes. Per la recepta utilitzar Pizz
 dificultat: ""
 temps: ""
 racions: 4
----
+---Estic recuperant fotos antiges de receptes. Per la recepta utilitzar [Pizza genèrica](/receptes/la-pizza-de-giorgia/) (gràcies Giorgia).
 
-[](http://1.bp.blogspot.com/-jHOpN46G2R4/UUomQk3-iAI/AAAAAAADnag/OJwNWXiZQ2E/s1600/minipizzes01.jpeg.scaled1000.jpg)
+## Galeria
 
-[](http://1.bp.blogspot.com/-hckhMdHqgiI/UUomQ3X2idI/AAAAAAADnak/WvShzr6l3xs/s1600/minipizzes02.jpeg.scaled1000.jpg)
-
-[](http://4.bp.blogspot.com/-d0awxRWmaOw/UUomRaIZLgI/AAAAAAADnao/8gTSpNsce98/s1600/minipizzes04.jpeg.scaled1000.jpg)
-
-[](http://1.bp.blogspot.com/-1x7aii7iIvc/UUomRTqrgMI/AAAAAAADna4/yRX7EL7L13U/s1600/minipizzes05.jpeg.scaled1000.jpg)
-
-  
-  
-Estic recuperant fotos antiges de receptes. Per la recepta utilitzar [Pizza genèrica](/receptes/la-pizza-de-giorgia/) (gràcies Giorgia).
+<div class="recepta-galeria">
+<a href="/images/receptes/mini-pizzes-01.jpg"><img src="/images/receptes/mini-pizzes-01.jpg" alt="mini pizzes: foto 1" loading="lazy"></a>
+<a href="/images/receptes/mini-pizzes-02.jpg"><img src="/images/receptes/mini-pizzes-02.jpg" alt="mini pizzes: foto 2" loading="lazy"></a>
+<a href="/images/receptes/mini-pizzes-03.jpg"><img src="/images/receptes/mini-pizzes-03.jpg" alt="mini pizzes: foto 3" loading="lazy"></a>
+</div>

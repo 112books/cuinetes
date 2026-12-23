@@ -14,13 +14,7 @@ lead: "Avui una nova recepta, una recepta impriovitzada segons el que he trobat 
 dificultat: ""
 temps: ""
 racions: 4
----
-
-[](http://1.bp.blogspot.com/-3uNtu8CJg64/UV17GEIwcUI/AAAAAAADoCE/Z5hy_K3QnMM/s1600/IMG_8202.jpg)
-
-  
-  
-Avui  
+---Avui  
 una nova recepta, una recepta impriovitzada segons el que he trobat  
 avui al super. Bé, a la peixateria del super on acostumo a comprar  
 hi havia una oferta de calamars. Aquestos, segons el cartell, son  
@@ -33,10 +27,6 @@ aprofitar aquestes viandes? Doncs senzill, feia temps que tenia ganes
 de fer pasta amb peix (o quelcom similar) així que cap a casa que hi  
 ha gana.  
 
-[](http://3.bp.blogspot.com/-10tZ8JYrO58/UV17BeI-mhI/AAAAAAADoCA/UYFpd5SuCCI/s1600/IMG_8200.jpg)
-
-  
-
 ##  Ingredients:
 
   * 1 Ceba
@@ -46,10 +36,6 @@ ha gana.
   * Un grapat de rossellones
   * 1 Bròquil
   * 700gr d'espagueti
-
-[](http://1.bp.blogspot.com/-VJDm036aq9w/UV168p4dJ0I/AAAAAAADoBw/UO_rnDdegbI/s1600/IMG_8198.jpg)
-
-[](http://4.bp.blogspot.com/-UWX6youxG-Q/UV16-TJJYOI/AAAAAAADoB4/JFPTrGql48k/s1600/IMG_8199.jpg)
 
 ##    
 
@@ -76,3 +62,11 @@ pasta i esperarem 5 minuts que es facin amics.
 
 I  
 ja està, a dinar que hi ha gana!!
+
+## Galeria
+
+<div class="recepta-galeria">
+<a href="/images/receptes/espagueti-amb-broquil-calamars-i-01.jpg"><img src="/images/receptes/espagueti-amb-broquil-calamars-i-01.jpg" alt="espagueti amb broquil calamars i: foto 1" loading="lazy"></a>
+<a href="/images/receptes/espagueti-amb-broquil-calamars-i-02.jpg"><img src="/images/receptes/espagueti-amb-broquil-calamars-i-02.jpg" alt="espagueti amb broquil calamars i: foto 2" loading="lazy"></a>
+<a href="/images/receptes/espagueti-amb-broquil-calamars-i-03.jpg"><img src="/images/receptes/espagueti-amb-broquil-calamars-i-03.jpg" alt="espagueti amb broquil calamars i: foto 3" loading="lazy"></a>
+</div>

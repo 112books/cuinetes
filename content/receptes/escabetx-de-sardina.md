@@ -14,9 +14,7 @@ lead: "Doncs si, quan veig unes boniques sardines no m'en puc estar. Així que a
 dificultat: ""
 temps: ""
 racions: 4
----
-
-Doncs si, quan veig unes boniques sardines no m'en puc estar. Així que avui amb la nevera a tope, m'he comprat mig quilo de sardines. Ja que tenia temps les he fet en escabetx i així les podré gaudir d'aquí un parell o tres de dies. Com més esperi més bones seràn.
+---Doncs si, quan veig unes boniques sardines no m'en puc estar. Així que avui amb la nevera a tope, m'he comprat mig quilo de sardines. Ja que tenia temps les he fet en escabetx i així les podré gaudir d'aquí un parell o tres de dies. Com més esperi més bones seràn.
 
 Recepta inspirada de la original [factorgastronomic.com](https://www.factorgastronomic.com/ingredient-principal/receptes-de-peix-i-marisc/recepta-sardines-en-escabetx/)
 
@@ -49,3 +47,15 @@ Recepta inspirada de la original [factorgastronomic.com](https://www.factorgastr
   * Teniu que intentar deixar-lo com a mínim 24 hores a la nevera i a mi mai m'aguanten més d'una setmana. Clar que s'acaben prest!
 
 * * * * * * * *
+
+## Galeria
+
+<div class="recepta-galeria">
+<a href="/images/receptes/escabetx-de-sardina-01.jpg"><img src="/images/receptes/escabetx-de-sardina-01.jpg" alt="escabetx de sardina: foto 1" loading="lazy"></a>
+<a href="/images/receptes/escabetx-de-sardina-02.jpg"><img src="/images/receptes/escabetx-de-sardina-02.jpg" alt="escabetx de sardina: foto 2" loading="lazy"></a>
+<a href="/images/receptes/escabetx-de-sardina-03.jpg"><img src="/images/receptes/escabetx-de-sardina-03.jpg" alt="escabetx de sardina: foto 3" loading="lazy"></a>
+<a href="/images/receptes/escabetx-de-sardina-04.jpg"><img src="/images/receptes/escabetx-de-sardina-04.jpg" alt="escabetx de sardina: foto 4" loading="lazy"></a>
+<a href="/images/receptes/escabetx-de-sardina-05.jpg"><img src="/images/receptes/escabetx-de-sardina-05.jpg" alt="escabetx de sardina: foto 5" loading="lazy"></a>
+<a href="/images/receptes/escabetx-de-sardina-06.jpg"><img src="/images/receptes/escabetx-de-sardina-06.jpg" alt="escabetx de sardina: foto 6" loading="lazy"></a>
+<a href="/images/receptes/escabetx-de-sardina-07.jpg"><img src="/images/receptes/escabetx-de-sardina-07.jpg" alt="escabetx de sardina: foto 7" loading="lazy"></a>
+</div>
