@@ -4,3 +4,9 @@ public/
 .DS_Store
 resources/_gen/
 node_modules/
+
+# Material d'entrada (fotos originals HEIC, esborranys de recepta)
+-receptes/
+
+# Python
+__pycache__/
