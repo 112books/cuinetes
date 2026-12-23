@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T16:09:53.570633Z",
+  "generated": "2026-12-23T21:44:38.004553Z",
   "period": {
     "start": "2025-12-23",
     "end": "2026-12-23"
@@ -882,6 +882,79 @@
       "count": 1
     }
   ],
+  "page_titles": {
+    "/": "Inici",
+    "/categories": "Categories",
+    "/tags": "Ingredients",
+    "/legal": "Avís legal i privacitat",
+    "/receptes/llenguado-allimonat-musclos-i-maduixes": "Llenguado allimonat, musclos i maduixes avinagrades",
+    "/receptes/falses-hamburgueses": "Falses hamburgueses",
+    "/receptes/sopa-de-melo": "Sopa de Meló",
+    "/receptes/pop-la-mallorquina": "Pop a la mallorquina",
+    "/receptes/ramen-de-porc": "Ramen de porc",
+    "/receptes/salsetes-picants-casolanes": "Salsetes picants casolanes",
+    "/receptes/curri-casola": "Curri amb pollastre i verdures a la japonesa des de zero",
+    "/receptes/llenguado-allimonat-musclos-i-maduixes_20": "Llenguado allimonat, musclos i maduixes avinagrades",
+    "/receptes/la-pizza-de-giorgia": "La Pizza de Giorgia",
+    "/receptes/mini-pizzes": "Mini pizzes",
+    "/receptes/torrada-amb-guacamole-i-salmo-fumat": "Torrada amb Guacamole i salmó fumat",
+    "/receptes/canelons-2013-sense-mantega": "Canelons 2013 (sense mantega)",
+    "/receptes/remanat-de-murgoles": "Remanat de múrgoles",
+    "/receptes/pizza-de-tres-peixos": "Pizza de tres peixos",
+    "/receptes/dobladillos-de-cadiz": "«Dobladillos del bar de La punta San Felipe» de Cadiz",
+    "/receptes/pollastre-al-forn-amb-la-recepte-den-martin-berasategui": "Pollastre al forn amb la recepte d'en Martín Berasategui",
+    "/receptes/pop-a-feira": "Pops petits a feira",
+    "/receptes/alberginies-al-forn-amb-mel": "Albergínies al forn amb mel",
+    "/receptes/suquet-de-rap-sopa-de-peix": "Suquet de rap + sopa de peix",
+    "/receptes/camagrocs-amb-patates-i-llom-embutxat-i": "Camagrocs amb patates (i llom embutxat, i formatge de Parmigiano-Reggiano)",
+    "/receptes/sarsuela-per-10-12-persones": "Sarsuela per a 10-12 persones",
+    "/receptes/filet-de-porc-a-la-cervesa": "Filet de porc a la cervesa Franziskaner",
+    "/receptes/avui-galtes-de-porc-bo-bonic-i-barat": "Avui galtes de porc; bo, bonic i barat",
+    "/receptes/papillot-de-salmo-amb-verduretes": "Papillot de salmó amb verduretes",
+    "/receptes/coliflor-amb-beixamel": "Coliflor amb beixamel",
+    "/receptes/escabetx-de-sardina": "Escabetx de sardina",
+    "/receptes/paella-expres": "Paella exprés",
+    "/receptes/pastis-de-gallineta": "Pastís de gallineta",
+    "/receptes/com-coure-be-larros-basmati": "Com coure bé l'arròs Basmati",
+    "/receptes/escabetx-catalano-japones-a-la-meva-manera": "Escabetx catalano-japonès a la meva manera",
+    "/receptes/tsukemono-casolans-amb-vinagre-darros": "Tsukemono casolans amb vinagre d’arròs",
+    "/receptes/sopa-de-ceva-porro-i-cardamomo-acompanyat-de-llom-embutxat": "Sopa de ceba, porro i cardamomo, acompanyat de llom embutxat",
+    "/receptes/pota-de-xai-al-forn": "Pota de xai al forn",
+    "/receptes/pastis-vegetal-avui-us-passo-aquest": "Pastís Vegetal",
+    "/receptes/humus-dalberginia-amb-magrana": "Humus d'albergínia amb magrana",
+    "/receptes/verdures-textures": "Verdures / textures",
+    "/receptes/truita-balearica": "Truita Baleàrica",
+    "/receptes/una-recepte-mes-de-borratja-amb": "Una recepte més de Borratja; amb botifarra i picada de fruits secs",
+    "/receptes/101-canelons-de-peix": "101 Canelons de peix",
+    "/receptes/pasta-de-boletus-i-nous-amb-fons-de": "Pasta de boletus i nous amb fons de ceba confitada al cava",
+    "/receptes/conill-avui-al-forn": "Conill; avui al forn",
+    "/receptes": "Receptes",
+    "/receptes/arros-amb-bacalla-i-carxofes": "Arròs amb bacallà i carxofes",
+    "/receptes/coc-rapid-de-garrofa": "Cóc ràpid de Garrofa",
+    "/receptes/turbot-al-forn": "Turbot al forn",
+    "/receptes/espaguetis-a-la-llimona-spaghetti-limonati": "Espaguetis a la llimona (Spaghetti limonati)",
+    "/receptes/espagueti-amb-broquil-calamars-i": "Espagueti amb broquil calamars i rossellones",
+    "/receptes/carbassa-farcida": "Carbassa farcida",
+    "/receptes/paella-de-marisc-rapida-senzilla-i-sense-miraments": "Paella de marisc ràpida, senzilla i sense miraments",
+    "/receptes/pollastre-rostit-amb-patates": "Pollastre rostit amb patates",
+    "/receptes/arros-amb-llom-embotxat": "Arròs amb llom embotxat",
+    "/receptes/salmo-al-micro-menjar-sanote-100x100": "Salmó al micro; menjar sanote 100&#215;100",
+    "/recomanacions/restaurants-japonesos-a-barcelona": "Restaurants japonesos a Barcelona",
+    "/recomanacions": "Recomanacions",
+    "/categories/segons": "Segons",
+    "/categories/entrants": "Entrants",
+    "/categories/primers": "Primers",
+    "/tags/basmati": "Basmati",
+    "/tags/cardamom": "Cardamom",
+    "/tags/cuina-japonesa": "Cuina japonesa",
+    "/categories/recomanacions": "Recomanacions",
+    "/tags/escabetx": "Escabetx",
+    "/tags/forn": "Forn",
+    "/tags/gambes": "Gambes",
+    "/tags/cues-de-rap": "Cues de rap",
+    "/tags/cuina-casolana": "Cuina casolana",
+    "/tags/daikon": "Daikon"
+  },
   "by_lang": {},
   "by_section": {
     "inici": 46,
@@ -1326,12 +1399,12 @@
     {
       "name": "Chrome",
       "id": "Chrome",
-      "count": 138
+      "count": 140
     },
     {
       "name": "Safari",
       "id": "Safari",
-      "count": 63
+      "count": 70
     },
     {
       "name": "Firefox",
@@ -1343,12 +1416,12 @@
     {
       "name": "Android",
       "id": "Android",
-      "count": 96
+      "count": 98
     },
     {
       "name": "iOS",
       "id": "iOS",
-      "count": 50
+      "count": 52
     },
     {
       "name": "Windows",
@@ -1358,7 +1431,7 @@
     {
       "name": "macOS",
       "id": "macOS",
-      "count": 24
+      "count": 29
     },
     {
       "name": "Linux",
@@ -1370,7 +1443,7 @@
     {
       "name": "phone",
       "id": "phone",
-      "count": 139
+      "count": 143
     },
     {
       "name": "desktop",
@@ -1378,21 +1451,21 @@
       "count": 50
     },
     {
+      "name": "desktophd",
+      "id": "desktophd",
+      "count": 13
+    },
+    {
       "name": "tablet",
       "id": "tablet",
       "count": 9
-    },
-    {
-      "name": "desktophd",
-      "id": "desktophd",
-      "count": 8
     }
   ],
   "locations": [
     {
       "name": "Spain",
       "id": "ES",
-      "count": 185
+      "count": 194
     },
     {
       "name": "United States",
@@ -1456,78 +1529,5 @@
       "id": "www.yahoo.com",
       "count": 1
     }
-  ],
-  "page_titles": {
-    "/": "Inici",
-    "/categories": "Categories",
-    "/tags": "Ingredients",
-    "/legal": "Avís legal i privacitat",
-    "/receptes/pop-a-feira": "Pops petits a feira",
-    "/receptes/pollastre-al-forn-amb-la-recepte-den-martin-berasategui": "Pollastre al forn amb la recepte d'en Martín Berasategui",
-    "/receptes/la-pizza-de-giorgia": "La Pizza de Giorgia",
-    "/receptes/101-canelons-de-peix": "101 Canelons de peix",
-    "/receptes/pop-la-mallorquina": "Pop a la mallorquina",
-    "/receptes/truita-balearica": "Truita Baleàrica",
-    "/receptes/tsukemono-casolans-amb-vinagre-darros": "Tsukemono casolans amb vinagre d’arròs",
-    "/receptes/curri-casola": "Curri amb pollastre i verdures a la japonesa des de zero",
-    "/receptes/arros-amb-bacalla-i-carxofes": "Arròs amb bacallà i carxofes",
-    "/receptes/coliflor-amb-beixamel": "Coliflor amb beixamel",
-    "/receptes/salmo-al-micro-menjar-sanote-100x100": "Salmó al micro; menjar sanote 100&#215;100",
-    "/receptes/conill-avui-al-forn": "Conill; avui al forn",
-    "/receptes/espagueti-amb-broquil-calamars-i": "Espagueti amb broquil calamars i rossellones",
-    "/receptes/canelons-2013-sense-mantega": "Canelons 2013 (sense mantega)",
-    "/receptes/papillot-de-salmo-amb-verduretes": "Papillot de salmó amb verduretes",
-    "/receptes/escabetx-catalano-japones-a-la-meva-manera": "Escabetx catalano-japonès a la meva manera",
-    "/receptes/verdures-textures": "Verdures / textures",
-    "/receptes/falses-hamburgueses": "Falses hamburgueses",
-    "/receptes/pastis-vegetal-avui-us-passo-aquest": "Pastís Vegetal",
-    "/receptes/llenguado-allimonat-musclos-i-maduixes_20": "Llenguado allimonat, musclos i maduixes avinagrades",
-    "/receptes/alberginies-al-forn-amb-mel": "Albergínies al forn amb mel",
-    "/receptes/camagrocs-amb-patates-i-llom-embutxat-i": "Camagrocs amb patates (i llom embutxat, i formatge de Parmigiano-Reggiano)",
-    "/receptes/sarsuela-per-10-12-persones": "Sarsuela per a 10-12 persones",
-    "/receptes/dobladillos-de-cadiz": "«Dobladillos del bar de La punta San Felipe» de Cadiz",
-    "/receptes/llenguado-allimonat-musclos-i-maduixes": "Llenguado allimonat, musclos i maduixes avinagrades",
-    "/receptes/pota-de-xai-al-forn": "Pota de xai al forn",
-    "/receptes/espaguetis-a-la-llimona-spaghetti-limonati": "Espaguetis a la llimona (Spaghetti limonati)",
-    "/receptes/escabetx-de-sardina": "Escabetx de sardina",
-    "/receptes/pollastre-rostit-amb-patates": "Pollastre rostit amb patates",
-    "/receptes/pizza-de-tres-peixos": "Pizza de tres peixos",
-    "/receptes/paella-expres": "Paella exprés",
-    "/receptes/salsetes-picants-casolanes": "Salsetes picants casolanes",
-    "/receptes/suquet-de-rap-sopa-de-peix": "Suquet de rap + sopa de peix",
-    "/receptes/ramen-de-porc": "Ramen de porc",
-    "/receptes/torrada-amb-guacamole-i-salmo-fumat": "Torrada amb Guacamole i salmó fumat",
-    "/receptes/mini-pizzes": "Mini pizzes",
-    "/receptes/carbassa-farcida": "Carbassa farcida",
-    "/receptes/filet-de-porc-a-la-cervesa": "Filet de porc a la cervesa Franziskaner",
-    "/receptes/arros-amb-llom-embotxat": "Arròs amb llom embotxat",
-    "/receptes/humus-dalberginia-amb-magrana": "Humus d'albergínia amb magrana",
-    "/receptes/sopa-de-melo": "Sopa de Meló",
-    "/receptes/una-recepte-mes-de-borratja-amb": "Una recepte més de Borratja; amb botifarra i picada de fruits secs",
-    "/receptes/paella-de-marisc-rapida-senzilla-i-sense-miraments": "Paella de marisc ràpida, senzilla i sense miraments",
-    "/receptes/avui-galtes-de-porc-bo-bonic-i-barat": "Avui galtes de porc; bo, bonic i barat",
-    "/receptes/coc-rapid-de-garrofa": "Cóc ràpid de Garrofa",
-    "/receptes/remanat-de-murgoles": "Remanat de múrgoles",
-    "/receptes/sopa-de-ceva-porro-i-cardamomo-acompanyat-de-llom-embutxat": "Sopa de ceba, porro i cardamomo, acompanyat de llom embutxat",
-    "/receptes/pasta-de-boletus-i-nous-amb-fons-de": "Pasta de boletus i nous amb fons de ceba confitada al cava",
-    "/receptes/pastis-de-gallineta": "Pastís de gallineta",
-    "/receptes/com-coure-be-larros-basmati": "Com coure bé l'arròs Basmati",
-    "/receptes": "Receptes",
-    "/receptes/turbot-al-forn": "Turbot al forn",
-    "/recomanacions/restaurants-japonesos-a-barcelona": "Restaurants japonesos a Barcelona",
-    "/recomanacions": "Recomanacions",
-    "/categories/segons": "Segons",
-    "/categories/entrants": "Entrants",
-    "/categories/primers": "Primers",
-    "/tags/basmati": "Basmati",
-    "/tags/cardamom": "Cardamom",
-    "/tags/cuina-japonesa": "Cuina japonesa",
-    "/categories/recomanacions": "Recomanacions",
-    "/tags/escabetx": "Escabetx",
-    "/tags/forn": "Forn",
-    "/tags/gambes": "Gambes",
-    "/tags/cues-de-rap": "Cues de rap",
-    "/tags/cuina-casolana": "Cuina casolana",
-    "/tags/daikon": "Daikon"
-  }
+  ]
 }
