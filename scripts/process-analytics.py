@@ -1,4 +1,4 @@
-import json, sys, os
+import json, sys, os, re
 from datetime import datetime, timezone
 
 def safe_get(data, key, default=None):
@@ -26,6 +26,42 @@ def extract_section(path):
     if idx == 0 and len(parts) > 1 and parts[1] in LANGS:
         idx = 2
     return parts[idx] if idx < len(parts) else 'inici'
+
+def read_frontmatter_title(path):
+    """Títol del front matter d'un fitxer Markdown de Hugo."""
+    try:
+        with open(path, encoding="utf-8") as f:
+            text = f.read()
+    except OSError:
+        return None
+    if not text.startswith("---"):
+        return None
+    m = re.search(r'^title:\s*"?(.+?)"?\s*$', text.split("---", 2)[1], re.M)
+    return m.group(1) if m else None
+
+def humanize(slug):
+    return slug.replace("-", " ").capitalize()
+
+def build_page_titles(content_dir="content"):
+    """Mapa path -> títol llegible, perquè la pestanya Pàgines mostri el títol
+    en lloc de la URL crua. Es genera des dels fitxers de contingut: no cal
+    compilar Hugo per tenir-lo."""
+    titles = {"/": "Inici", "/categories": "Categories", "/tags": "Ingredients"}
+    for dirpath, _dirs, files in os.walk(content_dir):
+        for name in files:
+            if not name.endswith(".md"):
+                continue
+            full = os.path.join(dirpath, name)
+            rel = os.path.relpath(full, content_dir).replace(os.sep, "/")
+            title = read_frontmatter_title(full)
+            if not title or rel == "_index.md":
+                continue
+            if rel.endswith("/_index.md"):
+                url = "/" + rel[:-len("/_index.md")]
+            else:
+                url = "/" + rel[:-3]
+            titles[url] = title
+    return titles
 
 def norm_items(items):
     out = []
@@ -176,6 +212,16 @@ def main():
     locations_raw = safe_get(safe_get(raw, "locations") or {}, "stats") or []
     refs_raw      = safe_get(safe_get(raw, "refs")      or {}, "stats") or []
 
+    # Títols de les pàgines. Les pàgines de taxonomia (/tags/forn,
+    # /categories/segons) no tenen fitxer, es dedueixen del slug.
+    page_titles = build_page_titles()
+    for path in pages_daily:
+        if path in page_titles:
+            continue
+        parts = [p for p in path.strip("/").split("/") if p]
+        if len(parts) == 2 and parts[0] in ("categories", "tags"):
+            page_titles[path] = humanize(parts[1])
+
     output = {
         "generated":    datetime.now(timezone.utc).isoformat().replace('+00:00', 'Z'),
         "period":       {"start": start_date, "end": end_date},
@@ -183,6 +229,7 @@ def main():
         "total_unique": total_unique,
         "hits_by_day":  hits_by_day_list,
         "hits":         hits_top,
+        "page_titles":  page_titles,
         "by_lang":      by_lang,
         "by_section":   by_section,
         "pages_daily":    sort_daily(pages_daily),

@@ -19,16 +19,12 @@
     pwHash:       'ec689a6b20231cab576cd7604ab478777e3e23bd4e4822dbc841779afa57fbbf',
     dataUrl:      'analytics.json',
     sectionNames: {
-      "inici":               "Inici",
-      "qui-soc":             "Qui soc",
-      "el-que-faig":         "El que faig",
-      "comunicacio-cultural":"Comunicació cultural",
-      "projectes-en-curs":   "Projectes en curs",
-      "obres-publicades":    "Obres publicades",
-      "trajectoria":         "Trajectòria",
-      "articles":            "Articles",
-      "premsa":              "Premsa",
-      "contacte":            "Contacte",
+      "inici":         "Inici",
+      "receptes":      "Receptes",
+      "tags":          "Ingredients",
+      "categories":    "Categories",
+      "recomanacions": "Recomanacions",
+      "legal":         "Avís legal",
     },
   };
   </script>
@@ -423,7 +419,7 @@
 <div id="dashboard">
 
   <div class="topbar">
-    <div class="topbar-logo">about<em>.</em>pocallum<em>.</em>cat <span style="color:var(--mid);font-weight:400;font-size:.85em;">/ stats</span></div>
+    <div class="topbar-logo"><span id="topbar-site"></span> <span style="color:var(--mid);font-weight:400;font-size:.85em;">/ stats</span></div>
     <div class="topbar-meta">
       <div class="topbar-gen" id="topbar-gen">carregant…</div>
     </div>
@@ -555,6 +551,11 @@
 </div>
 
 <script>
+
+/* El nom del lloc surt de CFG.siteName — així no es queda desfasat com
+   passava amb el text fix de la plantilla original. */
+document.getElementById('topbar-site').innerHTML =
+  CFG.siteName.split('.').map(p => p.replace(/[<>&]/g, '')).join('<em>.</em>');
 
 document.getElementById('btn-refresh').addEventListener('click', () => {
   loadData();
@@ -921,10 +922,19 @@ function renderSections(data) {
   renderBars('sections-wrap', items);
 }
 
+function pageTitle(data, path) {
+  const titles = data.page_titles || {};
+  if (titles[path]) return titles[path];
+  const parts = path.split('/').filter(Boolean);
+  const last = parts[parts.length - 1] || path;
+  const human = last.replace(/-/g, ' ').replace(/^./, c => c.toUpperCase());
+  return parts.length > 1 ? human : path;
+}
+
 function renderPages(data) {
   const { pageMap } = pagesPeriodData(data);
   const items = Object.entries(pageMap)
-    .map(([path, count]) => ({ name: path, count, href: path }))
+    .map(([path, count]) => ({ name: pageTitle(data, path), count, href: path }))
     .sort((a,b) => b.count - a.count)
     .slice(0, 15);
   renderBars('pages-wrap', items, { withLinks: true, colorClass: 'ink2' });
