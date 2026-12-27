@@ -144,4 +144,5 @@ Aquí està feta amb gallineta, que és igual de bona i molt més econòmica. El
 <a href="/images/receptes/pastis-de-gallineta-09.jpg"><img src="/images/receptes/pastis-de-gallineta-09.jpg" alt="Pastís de gallineta: pas 9" loading="lazy"></a>
 <a href="/images/receptes/pastis-de-gallineta-10.jpg"><img src="/images/receptes/pastis-de-gallineta-10.jpg" alt="Pastís de gallineta: pas 10" loading="lazy"></a>
 <a href="/images/receptes/pastis-de-gallineta-11.jpg"><img src="/images/receptes/pastis-de-gallineta-11.jpg" alt="Pastís de gallineta: pas 11" loading="lazy"></a>
+<a href="/images/receptes/pastis-de-gallineta-12.jpg"><img src="/images/receptes/pastis-de-gallineta-12.jpg" alt="Pastís de gallineta amb salsa rosa, llest per servir" loading="lazy"></a>
 </div>
