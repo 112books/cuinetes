@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-29T19:27:31.597058Z",
+  "generated": "2026-12-30T16:43:15.351419Z",
   "period": {
-    "start": "2025-12-29",
-    "end": "2026-12-29"
+    "start": "2025-12-30",
+    "end": "2026-12-30"
   },
-  "total": 232,
+  "total": 234,
   "total_unique": 0,
   "hits_by_day": [
     {
@@ -733,7 +733,11 @@
     },
     {
       "date": "2026-12-29",
-      "count": 0
+      "count": 1
+    },
+    {
+      "date": "2026-12-30",
+      "count": 1
     }
   ],
   "hits": [
@@ -743,11 +747,11 @@
     },
     {
       "path": "/receptes/pollastre-al-forn-amb-la-recepte-den-martin-berasategui",
-      "count": 47
+      "count": 48
     },
     {
       "path": "/receptes/sarsuela-per-10-12-persones",
-      "count": 14
+      "count": 15
     },
     {
       "path": "/receptes/com-coure-be-larros-basmati",
@@ -1012,7 +1016,7 @@
   "by_lang": {},
   "by_section": {
     "inici": 50,
-    "receptes": 153,
+    "receptes": 155,
     "categories": 12,
     "tags": 15,
     "recomanacions": 1,
@@ -1093,7 +1097,8 @@
       "2026-12-20": 1,
       "2026-12-23": 1,
       "2026-12-24": 2,
-      "2026-12-25": 2
+      "2026-12-25": 2,
+      "2026-12-29": 1
     },
     "/receptes/sarsuela-per-10-12-persones": {
       "2026-08-15": 1,
@@ -1108,7 +1113,8 @@
       "2026-12-17": 1,
       "2026-12-22": 1,
       "2026-12-25": 1,
-      "2026-12-27": 1
+      "2026-12-27": 1,
+      "2026-12-30": 1
     },
     "/receptes/com-coure-be-larros-basmati": {
       "2026-07-22": 1,
@@ -1404,7 +1410,9 @@
       "2026-12-24": 3,
       "2026-12-25": 4,
       "2026-12-26": 1,
-      "2026-12-27": 4
+      "2026-12-27": 4,
+      "2026-12-29": 1,
+      "2026-12-30": 1
     },
     "inici": {
       "2026-07-01": 5,
@@ -1497,12 +1505,12 @@
     {
       "name": "Chrome",
       "id": "Chrome",
-      "count": 149
+      "count": 152
     },
     {
       "name": "Safari",
       "id": "Safari",
-      "count": 78
+      "count": 80
     },
     {
       "name": "Firefox",
@@ -1514,22 +1522,22 @@
     {
       "name": "Android",
       "id": "Android",
-      "count": 105
+      "count": 107
     },
     {
       "name": "iOS",
       "id": "iOS",
-      "count": 57
+      "count": 58
     },
     {
       "name": "Windows",
       "id": "Windows",
-      "count": 35
+      "count": 36
     },
     {
       "name": "macOS",
       "id": "macOS",
-      "count": 32
+      "count": 33
     },
     {
       "name": "Linux",
@@ -1541,17 +1549,17 @@
     {
       "name": "phone",
       "id": "phone",
-      "count": 155
+      "count": 158
     },
     {
       "name": "desktop",
       "id": "desktop",
-      "count": 55
+      "count": 56
     },
     {
       "name": "desktophd",
       "id": "desktophd",
-      "count": 13
+      "count": 14
     },
     {
       "name": "tablet",
@@ -1563,7 +1571,7 @@
     {
       "name": "Spain",
       "id": "ES",
-      "count": 210
+      "count": 215
     },
     {
       "name": "United States",
@@ -1590,7 +1598,7 @@
     {
       "name": "Google",
       "id": "Google",
-      "count": 136
+      "count": 137
     },
     {
       "name": "Desconegut",
